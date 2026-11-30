@@ -46,7 +46,8 @@ jobs:
 
       - name: Check that the IG builds successfully
         env:
-          JAVA_TOOL_OPTIONS: "-Xmx8g -Dfile.encoding=UTF-8"
+          # Leave memory for Jekyll, which the publisher runs alongside Java.
+          JAVA_TOOL_OPTIONS: "-Xmx5g -Dfile.encoding=UTF-8"
         run: |
           # Run the publisher directly against the working https terminology server.
           # scripts/_genonce.sh uses the same broken `curl -sSf tx.fhir.org` check and falls
