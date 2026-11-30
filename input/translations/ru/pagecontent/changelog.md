@@ -1,5 +1,9 @@
 ### В разработке
 
+#### Добавлено
+
+[Blood InventoryReport](StructureDefinition-blood-inventory-report.html) описывает остатки и утилизацию крови; добавлены расширение роли отправителя, наборы групп крови и видов продуктов и примеры отчётов.
+
 #### Изменено
 
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html) (ранее Blood component processing operations): добавлен код контроля качества продукта крови.

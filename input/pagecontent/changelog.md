@@ -1,5 +1,9 @@
 ### In development
 
+#### Added
+
+[Blood InventoryReport](StructureDefinition-blood-inventory-report.html) reports blood stock snapshots and disposal, with a reporter role extension, blood group and product type value sets, and examples.
+
 #### Changed
 
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html), formerly Blood component processing operations, adds a code for blood product quality control.

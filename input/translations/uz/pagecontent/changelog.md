@@ -1,5 +1,9 @@
 ### Ishlab chiqilmoqda
 
+#### Qo'shildi
+
+[Blood InventoryReport](StructureDefinition-blood-inventory-report.html) qon zaxiralari va utilizatsiyasini qayd etadi; hisobot beruvchi roli kengaytmasi, qon guruhi va mahsulot turi to'plamlari hamda hisobot misollari qo'shildi.
+
 #### O'zgartirildi
 
 [027-shakl](StructureDefinition-form-027-medical-record-extract-composition.html) ambulator va statsionar kartadan ko'chirmalar uchun `emdoc-0010-0106` kodini ishlatadi, ularni `Encounter.class` (`AMB` yoki `IMP`) farqlaydi. Belgilangan `type` endi eski "Extract from inpatient medical record" nomini o'z ichiga olmaydi.

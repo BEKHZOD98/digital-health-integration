@@ -172,3 +172,14 @@ Context: ServiceRequest
 * value[x] only CodeableConcept
 * value[x] 1..1
 * valueCodeableConcept from OrdersFundingResolutionVS (required)
+
+Extension: BloodInventoryReporterRole
+Id: blood-inventory-reporter-role
+Title: "Blood inventory reporter role"
+Description: "The role of the person reporting a blood inventory report."
+Context: InventoryReport.reporter
+* ^status = #draft
+* ^experimental = true
+* extension 0..0
+* value[x] 1..1
+* value[x] only Reference(UZCorePractitionerRole)
