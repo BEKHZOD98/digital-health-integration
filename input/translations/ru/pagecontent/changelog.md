@@ -2,6 +2,8 @@
 
 #### Добавлено
 
+[Dispensary Condition](StructureDefinition-dispensary-condition.html) фиксирует диагноз, по которому пациент взят на диспансерный учёт. Значение DMED `disease_nature` передаётся в расширении HL7 `condition-diseaseCourse` для острого и подострого заболевания или в новом расширении [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) для впервые выявленного в жизни или в текущем году, кодами SNOMED CT, кроме локального `chr-0128-0005` для текущего года. [ConceptMap DMED](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) даёт код для каждого значения DMED.
+
 Кодовые системы токенов DMED и [ConceptMap](form-003-mapping.html) для Формы 003 сопоставляют значения титульного листа (способ транспортировки, результат лечения, трудоспособность, причину госпитализации и обследование при поступлении) с кодами, которые передаёт документ, а группа крови, резус-фактор и тип диагноза переиспользуют карты Форм 111 и 027.
 
 Кодовые системы токенов DMED и [ConceptMap](form-027-mapping.html) для Формы 027 сопоставляют тип диагноза, а также вид, цель и статус госпитализации. Кодовые системы [Hospitalization purpose](CodeSystem-hospitalization-purpose-cs.html) и [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html) кодируют цели направления, которых нет в core `encounter-type-cs`, и условия лечения, а второй [пример](Bundle-example-form-027-emergency-admission.html) показывает экстренную госпитализацию без направления.
