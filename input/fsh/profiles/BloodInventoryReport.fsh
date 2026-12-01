@@ -14,7 +14,7 @@ Description: "Blood service stock snapshots and disposal reports by storage loca
 * reporter.extension contains BloodInventoryReporterRole named reporterRole 0..1 MS
 * reporter.extension[reporterRole] ^short = "Practitioner role of the reporter"
 * inventoryListing.itemStatus 1..1 MS
-* inventoryListing.item.category 0..1 MS
+* inventoryListing.item.category MS
 * inventoryListing.item.category from BloodGroupRhVS (required)
 * inventoryListing.item.item only CodeableReference(UZCoreInventoryItem or UZCoreBiologicallyDerivedProduct)
 * inventoryListing.item.item from BloodInventoryProductTypeVS (required)

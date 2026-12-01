@@ -11,10 +11,8 @@ Usage: #example
 * inventoryListing[0].location = Reference(Location/example-blood-service-laboratory)
 * inventoryListing[0].itemStatus = $inventory-status-cs#available "Mavjud"
 * inventoryListing[0].item[0].category = $sct#278149003
+* inventoryListing[0].item[0].quantity = $sct#732982009 "Bag"
 * inventoryListing[0].item[0].quantity.value = 42
-* inventoryListing[0].item[0].quantity.system = "http://snomed.info/sct"
-* inventoryListing[0].item[0].quantity.code = #732982009
-* inventoryListing[0].item[0].quantity.unit = "Bag"
 * inventoryListing[0].item[0].item.concept = $sct#431069006
 * inventoryListing[1].location = Reference(Location/example-blood-service-laboratory)
 * inventoryListing[1].itemStatus = $inventory-status-cs#available "Mavjud"
@@ -37,10 +35,8 @@ Usage: #example
 * inventoryListing[0].location = Reference(Location/example-cold-storage-shelf)
 * inventoryListing[0].itemStatus = $inventory-status-cs#discarded "Utilizatsiya qilindi"
 * inventoryListing[0].item[0].category = $sct#278149003
+* inventoryListing[0].item[0].quantity = $sct#732982009 "Bag"
 * inventoryListing[0].item[0].quantity.value = 1
-* inventoryListing[0].item[0].quantity.system = "http://snomed.info/sct"
-* inventoryListing[0].item[0].quantity.code = #732982009
-* inventoryListing[0].item[0].quantity.unit = "Bag"
 * inventoryListing[0].item[0].item = Reference(InventoryItem/example-inventory-item-rbc)
 * inventoryListing[1].location = Reference(Location/example-cold-storage-shelf)
 * inventoryListing[1].itemStatus = $inventory-status-cs#discarded "Utilizatsiya qilindi"

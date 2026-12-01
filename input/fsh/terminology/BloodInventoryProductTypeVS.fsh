@@ -1,7 +1,7 @@
 ValueSet: BloodInventoryProductTypeVS
 Id: blood-inventory-product-type-vs
 Title: "Blood inventory product type"
-Description: "Blood product types reported in a blood inventory snapshot."
+Description: "Blood inventory product types"
 * insert IntegrationsValueSet(blood-inventory-product-type-vs)
 * ^status = #draft
 * ^experimental = true

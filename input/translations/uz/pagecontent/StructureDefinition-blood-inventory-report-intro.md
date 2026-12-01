@@ -2,9 +2,9 @@
 
 Blood InventoryReport [UZ Core InventoryReport](https://dhp.uz/fhir/core/uz/StructureDefinition-uz-core-inventoryreport.html) asosida saqlash joylaridagi qon zaxirasi va utilizatsiyani tavsiflaydi. [Qon xizmati](blood-service.html#stock) sahifasiga qarang.
 
-### Majburiy va qo'llab-quvvatlanadigan elementlar
+### Majburiy va Must Support ma'lumot elementlari
 
-Majburiy elementlar bo'lishi, Must Support elementlari ma'lumot mavjud bo'lganda qo'llab-quvvatlanishi kerak. Aniq cheklovlar profilda berilgan.
+Quyidagi elementlar har doim mavjud bo'lishi (majburiy) yoki ma'lumot mavjud bo'lganda qo'llab-quvvatlanishi shart ([Must Support](https://dhp.uz/fhir/core/uz/must-support.html)) - hammasi talab qilinmaydi, lekin tizimingiz har bir Must Support elementini ma'lumotga ega bo'lganda to'ldirishi va qabul qilishda uni qayta ishlashi shart. Bu inson o'qiy oladigan xulosa; quyidagi [rasmiy ko'rinishlar](#profile) aniq kardinalliklar, turlar va terminologiya bog'lanishlarini beradi.
 
 #### Har bir Blood InventoryReport quyidagilarga ega bo'lishi kerak
 
@@ -12,12 +12,117 @@ Holat, hisob turi, hisobot vaqti va joy hamda holat ko'rsatilgan kamida bitta ro
 
 #### Har bir Blood InventoryReport quyidagilarni qo'llab-quvvatlashi kerak
 
-Hisobot beruvchi, davr, joy, holat, hisob vaqti, qon guruhi, miqdor, mahsulot, izoh va operatsiya ma'lumotlari.
+- hisobot beruvchi va hisobot davri;
+- ro'yxatdagi saqlash joyi, holat va hisob vaqti;
+- har bir satrdagi toifa, miqdor va mahsulot turi yoki havola;
+- izohlar, difference uchun esa operatsiya turi va sababi.
 
-### JSON yaratish
+### JSON ni bosqichma-bosqich qurish
 
-Snapshot uchun mahsulot turini `item.concept` da, utilizatsiya difference uchun aniq InventoryItem havolasini `item.reference` da bering. Paket va litrlar alohida ro'yxatlarda beriladi va qo'shilmaydi. [Zaxira](InventoryReport-example-blood-inventory-snapshot.html) va [utilizatsiya](InventoryReport-example-blood-inventory-disposal.html) misollariga qarang. Nol miqdorli satrlar yuborilmaydi.
+Snapshot uchun mahsulot turini `item.concept` da, utilizatsiya difference uchun aniq InventoryItem havolasini `item.reference` da bering. Paket va litrlar alohida ro'yxatlarda beriladi va qo'shilmaydi. Nol miqdorli satrlar yuborilmaydi.
 
 UZ Core asosiy profili `reporter` da PractitionerRole ga bevosita havola qilishga ruxsat bermaydi. Rolni `reporter` dagi [kengaytmada](StructureDefinition-blood-inventory-reporter-role.html), zarur bo'lsa shu Practitioner ga bevosita havola bilan birga ko'rsating. Utilizatsiya havolasi aniq inventar birligini ko'rsatishi kerak.
 
-[Quick Start](#quick-start) bo'limiga qarang.
+To'liq namunaviy nusxalar - [zaxira](InventoryReport-example-blood-inventory-snapshot.html) va [utilizatsiya](InventoryReport-example-blood-inventory-disposal.html) misollari.
+
+#### Eng kichik snapshot
+
+Bazaviy resurs `status`, `countType` va `reportedDateTime` ni, UZ Core `location` ko'rsatilgan ro'yxatni, ushbu profil `itemStatus` ni talab qiladi, har bir resurs esa o'z profilini `meta.profile` da ko'rsatadi:
+
+```json
+{
+  "resourceType": "InventoryReport",
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "status": "active",
+  "countType": "snapshot",
+  "reportedDateTime": "2026-11-29T18:00:00+05:00",
+  "inventoryListing": [ {
+    "location": { "reference": "Location/[id]" },
+    "itemStatus": { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/inventoryitem-inventory-status-cs",
+      "code": "available"
+    } ] },
+    "item": [ {
+      "quantity": { "value": 42, "unit": "Bag", "system": "http://snomed.info/sct", "code": "732982009" },
+      "item": { "concept": { "coding": [ { "system": "http://snomed.info/sct", "code": "431069006" } ] } }
+    } ]
+  } ]
+}
+```
+
+#### Qon guruhi, hisobot beruvchi roli va litrlar bilan snapshot
+
+`item.category` ga qon guruhi va rezusni, `reporter` dagi kengaytmaga hisobot beruvchi rolini va xuddi shu zaxira uchun litrlardagi ikkinchi ro'yxatni qo'shing:
+
+```json
+{
+  "resourceType": "InventoryReport",
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "status": "active",
+  "countType": "snapshot",
+  "reportedDateTime": "2026-11-29T18:00:00+05:00",
+  "reporter": { "extension": [ {
+    "url": "https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-reporter-role",
+    "valueReference": { "reference": "PractitionerRole/[id]" }
+  } ] },
+  "inventoryListing": [ {
+    "location": { "reference": "Location/[id]" },
+    "itemStatus": { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/inventoryitem-inventory-status-cs",
+      "code": "available"
+    } ] },
+    "item": [ {
+      "category": { "coding": [ { "system": "http://snomed.info/sct", "code": "278149003" } ] },
+      "quantity": { "value": 42, "unit": "Bag", "system": "http://snomed.info/sct", "code": "732982009" },
+      "item": { "concept": { "coding": [ { "system": "http://snomed.info/sct", "code": "431069006" } ] } }
+    } ]
+  }, {
+    "location": { "reference": "Location/[id]" },
+    "itemStatus": { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/inventoryitem-inventory-status-cs",
+      "code": "available"
+    } ] },
+    "item": [ {
+      "category": { "coding": [ { "system": "http://snomed.info/sct", "code": "278149003" } ] },
+      "quantity": { "value": 18.9, "unit": "L", "system": "http://unitsofmeasure.org", "code": "L" },
+      "item": { "concept": { "coding": [ { "system": "http://snomed.info/sct", "code": "431069006" } ] } }
+    } ]
+  } ]
+}
+```
+
+#### Utilizatsiya
+
+Difference operatsiya turi va uning sababini qo'shadi, `itemStatus` ni `discarded` ga o'rnatadi va mahsulot turi o'rniga utilizatsiya qilinayotgan InventoryItem ga havola qiladi:
+
+```json
+{
+  "resourceType": "InventoryReport",
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "status": "active",
+  "countType": "difference",
+  "operationType": { "coding": [ {
+    "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/inventory-operation-type-cs",
+    "code": "invop-0001-00002"
+  } ] },
+  "operationTypeReason": { "coding": [ {
+    "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/inventory-operation-reason-cs",
+    "code": "invrs-0001-00012"
+  } ] },
+  "reportedDateTime": "2026-11-29T15:20:00+05:00",
+  "inventoryListing": [ {
+    "location": { "reference": "Location/[id]" },
+    "itemStatus": { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/inventoryitem-inventory-status-cs",
+      "code": "discarded"
+    } ] },
+    "item": [ {
+      "category": { "coding": [ { "system": "http://snomed.info/sct", "code": "278149003" } ] },
+      "quantity": { "value": 1, "unit": "Bag", "system": "http://snomed.info/sct", "code": "732982009" },
+      "item": { "reference": { "reference": "InventoryItem/[id]" } }
+    } ]
+  } ]
+}
+```
+
+[Tez boshlash](#quick-start) bo'limiga qarang.

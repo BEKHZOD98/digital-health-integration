@@ -2,9 +2,9 @@
 
 Blood InventoryReport описывает остатки и утилизацию крови по местам хранения на основе [UZ Core InventoryReport](https://dhp.uz/fhir/core/ru/StructureDefinition-uz-core-inventoryreport.html). См. [Служба крови](blood-service.html#stock).
 
-### Обязательные и поддерживаемые элементы
+### Обязательные и поддерживаемые (Must Support) элементы данных
 
-Обязательные элементы должны присутствовать; элементы Must Support поддерживаются при наличии данных. Точные ограничения приведены в профиле.
+Приведённые ниже элементы должны всегда присутствовать (обязательные) или должны поддерживаться при наличии данных ([Must Support](https://dhp.uz/fhir/core/ru/must-support.html)) - не все они являются обязательными, но ваша система должна заполнять каждый элемент Must Support, когда у неё есть соответствующие данные, и обрабатывать его при получении. Это человекочитаемая сводка; [формальные представления](#profile) ниже дают точные кардинальности, типы и терминологические связки.
 
 #### Каждый Blood InventoryReport должен содержать
 
@@ -12,12 +12,117 @@ Blood InventoryReport описывает остатки и утилизацию 
 
 #### Каждый Blood InventoryReport должен поддерживать
 
-Отправителя, период, место, состояние, время подсчёта, группу крови, количество, продукт, примечания и данные операции.
+- отправителя и отчётный период;
+- место хранения, состояние и время подсчёта в списке;
+- категорию, количество и тип продукта или ссылку в каждой строке;
+- примечания, а для difference - тип и причину операции.
 
-### Построение JSON
+### Сборка JSON, шаг за шагом
 
-Для snapshot укажите тип продукта в `item.concept`, для утилизации difference — конкретный InventoryItem в `item.reference`. Мешки и литры передаются в отдельных списках и не суммируются. См. [остаток](InventoryReport-example-blood-inventory-snapshot.html) и [утилизацию](InventoryReport-example-blood-inventory-disposal.html). Строки с нулевым количеством не передаются.
+Для snapshot укажите тип продукта в `item.concept`, для утилизации difference - конкретный InventoryItem в `item.reference`. Мешки и литры передаются в отдельных списках и не суммируются. Строки с нулевым количеством не передаются.
 
 Родительский профиль UZ Core не допускает прямую ссылку на PractitionerRole в `reporter`. Укажите роль в [расширении reporter](StructureDefinition-blood-inventory-reporter-role.html), при необходимости вместе с прямой ссылкой на того же Practitioner. Ссылка при утилизации должна указывать на конкретную единицу товара.
 
-См. [Quick Start](#quick-start).
+Полные эталонные экземпляры - [остаток](InventoryReport-example-blood-inventory-snapshot.html) и [утилизация](InventoryReport-example-blood-inventory-disposal.html).
+
+#### Наименьший snapshot
+
+Базовый ресурс требует `status`, `countType` и `reportedDateTime`, UZ Core требует список с `location`, этот профиль требует `itemStatus`, и каждый ресурс указывает свой профиль в `meta.profile`:
+
+```json
+{
+  "resourceType": "InventoryReport",
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "status": "active",
+  "countType": "snapshot",
+  "reportedDateTime": "2026-11-29T18:00:00+05:00",
+  "inventoryListing": [ {
+    "location": { "reference": "Location/[id]" },
+    "itemStatus": { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/inventoryitem-inventory-status-cs",
+      "code": "available"
+    } ] },
+    "item": [ {
+      "quantity": { "value": 42, "unit": "Bag", "system": "http://snomed.info/sct", "code": "732982009" },
+      "item": { "concept": { "coding": [ { "system": "http://snomed.info/sct", "code": "431069006" } ] } }
+    } ]
+  } ]
+}
+```
+
+#### Snapshot с группой крови, ролью отправителя и литрами
+
+Добавьте группу крови и резус-фактор в `item.category`, роль отправителя в расширении на `reporter` и второй список для того же запаса в литрах:
+
+```json
+{
+  "resourceType": "InventoryReport",
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "status": "active",
+  "countType": "snapshot",
+  "reportedDateTime": "2026-11-29T18:00:00+05:00",
+  "reporter": { "extension": [ {
+    "url": "https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-reporter-role",
+    "valueReference": { "reference": "PractitionerRole/[id]" }
+  } ] },
+  "inventoryListing": [ {
+    "location": { "reference": "Location/[id]" },
+    "itemStatus": { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/inventoryitem-inventory-status-cs",
+      "code": "available"
+    } ] },
+    "item": [ {
+      "category": { "coding": [ { "system": "http://snomed.info/sct", "code": "278149003" } ] },
+      "quantity": { "value": 42, "unit": "Bag", "system": "http://snomed.info/sct", "code": "732982009" },
+      "item": { "concept": { "coding": [ { "system": "http://snomed.info/sct", "code": "431069006" } ] } }
+    } ]
+  }, {
+    "location": { "reference": "Location/[id]" },
+    "itemStatus": { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/inventoryitem-inventory-status-cs",
+      "code": "available"
+    } ] },
+    "item": [ {
+      "category": { "coding": [ { "system": "http://snomed.info/sct", "code": "278149003" } ] },
+      "quantity": { "value": 18.9, "unit": "L", "system": "http://unitsofmeasure.org", "code": "L" },
+      "item": { "concept": { "coding": [ { "system": "http://snomed.info/sct", "code": "431069006" } ] } }
+    } ]
+  } ]
+}
+```
+
+#### Утилизация
+
+Difference добавляет тип операции и её причину, устанавливает `itemStatus` в `discarded` и ссылается на утилизируемый InventoryItem вместо типа продукта:
+
+```json
+{
+  "resourceType": "InventoryReport",
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "status": "active",
+  "countType": "difference",
+  "operationType": { "coding": [ {
+    "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/inventory-operation-type-cs",
+    "code": "invop-0001-00002"
+  } ] },
+  "operationTypeReason": { "coding": [ {
+    "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/inventory-operation-reason-cs",
+    "code": "invrs-0001-00012"
+  } ] },
+  "reportedDateTime": "2026-11-29T15:20:00+05:00",
+  "inventoryListing": [ {
+    "location": { "reference": "Location/[id]" },
+    "itemStatus": { "coding": [ {
+      "system": "https://terminology.dhp.uz/fhir/core/CodeSystem/inventoryitem-inventory-status-cs",
+      "code": "discarded"
+    } ] },
+    "item": [ {
+      "category": { "coding": [ { "system": "http://snomed.info/sct", "code": "278149003" } ] },
+      "quantity": { "value": 1, "unit": "Bag", "system": "http://snomed.info/sct", "code": "732982009" },
+      "item": { "reference": { "reference": "InventoryItem/[id]" } }
+    } ]
+  } ]
+}
+```
+
+См. [Быстрый старт](#quick-start).

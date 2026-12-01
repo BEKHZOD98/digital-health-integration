@@ -175,7 +175,7 @@ Context: ServiceRequest
 
 Extension: BloodInventoryReporterRole
 Id: blood-inventory-reporter-role
-Title: "Blood inventory reporter role"
+Title: "Blood Inventory Reporter Role"
 Description: "The role of the person reporting a blood inventory report."
 Context: InventoryReport.reporter
 * ^status = #draft
