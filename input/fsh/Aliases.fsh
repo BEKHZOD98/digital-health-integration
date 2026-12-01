@@ -5,6 +5,7 @@ Alias: $gender-other = https://dhp.uz/fhir/core/StructureDefinition/gender-other
 Alias: $observation-status = http://hl7.org/fhir/observation-status
 Alias: $address-type = http://hl7.org/fhir/address-type
 Alias: $address-use = http://hl7.org/fhir/address-use
+Alias: $alternate-reference = http://hl7.org/fhir/StructureDefinition/alternate-reference
 Alias: $audit-event-action = http://hl7.org/fhir/audit-event-action
 Alias: $birthcertificate = https://adliya.uz/identifier/birthcertificate
 Alias: $bodysite = http://hl7.org/fhir/ValueSet/body-site

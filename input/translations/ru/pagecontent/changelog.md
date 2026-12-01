@@ -2,7 +2,7 @@
 
 #### Добавлено
 
-[Blood InventoryReport](StructureDefinition-blood-inventory-report.html) описывает остатки и утилизацию крови; добавлены расширение роли отправителя, набор групп крови и примеры отчётов, а для видов продуктов используется набор UZ Core.
+[Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) описывает остатки и утилизацию крови; добавлены набор групп крови и примеры отчётов, а для видов продуктов используется набор UZ Core.
 
 [Dispensary Condition](StructureDefinition-dispensary-condition.html) фиксирует диагноз, по которому пациент взят на диспансерный учёт. Значение DMED `disease_nature` передаётся в расширении HL7 `condition-diseaseCourse` для острого и подострого заболевания или в новом расширении [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) для впервые выявленного в жизни или в текущем году, кодами SNOMED CT, кроме локального `chr-0128-0005` для текущего года. [ConceptMap DMED](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) даёт код для каждого значения DMED.
 

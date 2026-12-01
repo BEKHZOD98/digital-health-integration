@@ -1,7 +1,7 @@
 ValueSet: BloodGroupRhVS
 Id: blood-group-rh-vs
 Title: "Blood group and Rh factor"
-Description: "ABO blood groups combined with the Rh D status for blood inventory reporting."
+Description: "Blood groups and Rh factors"
 * insert IntegrationsValueSet(blood-group-rh-vs)
 * ^status = #draft
 * ^experimental = true

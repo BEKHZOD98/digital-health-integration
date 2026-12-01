@@ -1,7 +1,7 @@
 CodeSystem: BloodGroupRhSnomedCS
 Id: blood-group-rh-snomed-cs
 Title: "Blood group and Rh factor translations"
-Description: "Uzbek and Russian translations for combined ABO blood group and Rh D codes."
+Description: "Blood group and Rh factor supplement with translations in Uzbek and Russian"
 * insert SupplementCodeSystemDraft(blood-group-rh-snomed-cs, $sct, 2026.1.0)
 * #278147001
   * ^designation[0].language = #uz
