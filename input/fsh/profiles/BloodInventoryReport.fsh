@@ -1,6 +1,6 @@
 Profile: BloodInventoryReport
 Parent: UZCoreInventoryReport
-Id: blood-inventory-report
+Id: blood-inventoryreport
 Title: "Blood InventoryReport"
 Description: "Blood service stock snapshots and disposal reports by storage location, blood group and product type."
 * ^status = #draft

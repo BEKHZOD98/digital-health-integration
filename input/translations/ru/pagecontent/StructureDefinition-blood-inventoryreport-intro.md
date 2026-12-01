@@ -32,7 +32,7 @@ Blood InventoryReport описывает остатки и утилизацию 
 ```json
 {
   "resourceType": "InventoryReport",
-  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventoryreport"] },
   "status": "active",
   "countType": "snapshot",
   "reportedDateTime": "2026-11-29T18:00:00+05:00",
@@ -57,7 +57,7 @@ Blood InventoryReport описывает остатки и утилизацию 
 ```json
 {
   "resourceType": "InventoryReport",
-  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventoryreport"] },
   "status": "active",
   "countType": "snapshot",
   "reportedDateTime": "2026-11-29T18:00:00+05:00",
@@ -98,7 +98,7 @@ Difference добавляет тип операции и её причину, у
 ```json
 {
   "resourceType": "InventoryReport",
-  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventoryreport"] },
   "status": "active",
   "countType": "difference",
   "operationType": { "coding": [ {

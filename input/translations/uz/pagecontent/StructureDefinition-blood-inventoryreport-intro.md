@@ -32,7 +32,7 @@ Bazaviy resurs `status`, `countType` va `reportedDateTime` ni, UZ Core `location
 ```json
 {
   "resourceType": "InventoryReport",
-  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventoryreport"] },
   "status": "active",
   "countType": "snapshot",
   "reportedDateTime": "2026-11-29T18:00:00+05:00",
@@ -57,7 +57,7 @@ Bazaviy resurs `status`, `countType` va `reportedDateTime` ni, UZ Core `location
 ```json
 {
   "resourceType": "InventoryReport",
-  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventoryreport"] },
   "status": "active",
   "countType": "snapshot",
   "reportedDateTime": "2026-11-29T18:00:00+05:00",
@@ -98,7 +98,7 @@ Difference operatsiya turi va uning sababini qo'shadi, `itemStatus` ni `discarde
 ```json
 {
   "resourceType": "InventoryReport",
-  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventoryreport"] },
   "status": "active",
   "countType": "difference",
   "operationType": { "coding": [ {

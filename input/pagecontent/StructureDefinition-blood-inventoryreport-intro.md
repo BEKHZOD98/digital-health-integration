@@ -30,7 +30,7 @@ The base resource requires `status`, `countType` and `reportedDateTime`, UZ Core
 ```json
 {
   "resourceType": "InventoryReport",
-  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventoryreport"] },
   "status": "active",
   "countType": "snapshot",
   "reportedDateTime": "2026-11-29T18:00:00+05:00",
@@ -55,7 +55,7 @@ Add the blood group and Rh factor in `item.category`, the reporter's role in the
 ```json
 {
   "resourceType": "InventoryReport",
-  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventoryreport"] },
   "status": "active",
   "countType": "snapshot",
   "reportedDateTime": "2026-11-29T18:00:00+05:00",
@@ -96,7 +96,7 @@ A difference adds the operation type and its reason, sets `itemStatus` to `disca
 ```json
 {
   "resourceType": "InventoryReport",
-  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-report"] },
+  "meta": { "profile": ["https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventoryreport"] },
   "status": "active",
   "countType": "difference",
   "operationType": { "coding": [ {
