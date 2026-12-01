@@ -6,7 +6,7 @@
 
 027-shakl uchun DMED tokenlari kod tizimlari va [ConceptMap'lar](form-027-mapping.html) tashxis turini hamda yotqizish turi, maqsadi va holatini moslashtiradi. [Hospitalization purpose](CodeSystem-hospitalization-purpose-cs.html) va [Hospitalization referral order parameter](CodeSystem-hospitalization-referral-order-parameter-cs.html) kod tizimlari core `encounter-type-cs`da yo'q yo'llanma maqsadlarini va davolash sharoitini kodlaydi, ikkinchi [misol](Bundle-example-form-027-emergency-admission.html) esa yo'llanmasiz shoshilinch yotqizishni ko'rsatadi.
 
-[Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) qon zaxiralari va utilizatsiyasini qayd etadi; hisobot beruvchi roli kengaytmasi, qon guruhi va mahsulot turi to'plamlari hamda hisobot misollari qo'shildi.
+[Blood InventoryReport](StructureDefinition-blood-inventoryreport.html) qon zaxiralari va utilizatsiyasini qayd etadi; qon guruhi va mahsulot turi to'plamlari hamda hisobot misollari qo'shildi.
 
 [Dispensary Condition](StructureDefinition-dispensary-condition.html) bemor dispanser hisobiga olingan tashxisni qayd etadi. DMED `disease_nature` qiymati o'tkir va yarim o'tkir kasallik uchun HL7 `condition-diseaseCourse` kengaytmasida yoki hayotda yoki joriy yilda birinchi marta aniqlangan kasallik uchun yangi [Dispensary Disease Episodicity](StructureDefinition-dispensary-disease-episodicity.html) kengaytmasida, joriy yil uchun mahalliy `chr-0128-0005` dan tashqari SNOMED CT kodlari bilan yuboriladi. [DMED ConceptMap](ConceptMap-dmed-dispensary-disease-nature-to-dhp.html) har bir DMED qiymati uchun kodni beradi.
 

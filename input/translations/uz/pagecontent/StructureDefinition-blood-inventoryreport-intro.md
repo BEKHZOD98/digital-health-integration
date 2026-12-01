@@ -8,7 +8,7 @@ Quyidagi elementlar har doim mavjud bo'lishi (majburiy) yoki ma'lumot mavjud bo'
 
 #### Har bir Blood InventoryReport quyidagilarga ega bo'lishi kerak
 
-Holat, hisob turi, hisobot vaqti va joy hamda holat ko'rsatilgan kamida bitta ro'yxat. Har bir satrda qon guruhi va rezus, miqdor va mahsulot turi yoki inventar obyektiga havola bo'ladi. Difference uchun operatsiya turi va sababi majburiy, snapshot uchun ular kiritilmaydi.
+Holat, hisob turi, hisobot vaqti va joy hamda holat ko'rsatilgan kamida bitta ro'yxat. Har bir satrda miqdor, snapshot uchun mahsulot turi yoki difference uchun inventar obyekti yoki qon mahsulotiga havola bo'ladi. Difference uchun operatsiya turi va sababi majburiy, snapshot uchun ular kiritilmaydi.
 
 #### Har bir Blood InventoryReport quyidagilarni qo'llab-quvvatlashi kerak
 
@@ -19,9 +19,9 @@ Holat, hisob turi, hisobot vaqti va joy hamda holat ko'rsatilgan kamida bitta ro
 
 ### JSON ni bosqichma-bosqich qurish
 
-Snapshot uchun mahsulot turini `item.concept` da bering; utilizatsiyada esa utilizatsiya qilinayotgan aniq birlikni InventoryItem sifatida `item.reference` da ko'rsating. Bir xil zaxirani ham paketlarda, ham litrlarda berish uchun ikkita ro'yxat yuboring - biri paketlarda, ikkinchisi litrlarda; ikkalasi bir xil zaxirani tavsiflaydi, shuning uchun ularni qo'shmang. Nol miqdorli satrlar yuborilmaydi.
+Snapshot uchun mahsulot turini `item.concept` da bering; utilizatsiyada esa utilizatsiya qilinayotgan aniq birlikni InventoryItem yoki BiologicallyDerivedProduct sifatida `item.reference` da ko'rsating. Bir xil zaxirani ham paketlarda, ham litrlarda berish uchun ikkita ro'yxat yuboring - biri paketlarda, ikkinchisi litrlarda; ikkalasi bir xil zaxirani tavsiflaydi, shuning uchun ularni qo'shmang. Nol miqdorli satrlar yuborilmaydi.
 
-UZ Core asosiy profili `reporter` da PractitionerRole ga bevosita havola qilishga ruxsat bermaydi. Rolni `reporter` dagi [kengaytmada](StructureDefinition-blood-inventory-reporter-role.html), zarur bo'lsa shu Practitioner ga bevosita havola bilan birga ko'rsating.
+UZ Core asosiy profili `reporter` da PractitionerRole ga bevosita havola qilishga ruxsat bermaydi. Rolni `reporter` dagi standart [alternate-reference](http://hl7.org/fhir/extensions/StructureDefinition-alternate-reference.html) kengaytmasida, zarur bo'lsa shu Practitioner ga bevosita havola bilan birga ko'rsating. `reporter` ga PractitionerRole qo'shish HL7 da [FHIR-60038](https://jira.hl7.org/browse/FHIR-60038) sifatida kuzatilmoqda.
 
 To'liq namunaviy nusxalar - [zaxira](InventoryReport-example-blood-inventory-snapshot.html) va [utilizatsiya](InventoryReport-example-blood-inventory-disposal.html) misollari.
 
@@ -62,7 +62,7 @@ Bazaviy resurs `status`, `countType` va `reportedDateTime` ni, UZ Core `location
   "countType": "snapshot",
   "reportedDateTime": "2026-11-29T18:00:00+05:00",
   "reporter": { "extension": [ {
-    "url": "https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-reporter-role",
+    "url": "http://hl7.org/fhir/StructureDefinition/alternate-reference",
     "valueReference": { "reference": "PractitionerRole/[id]" }
   } ] },
   "inventoryListing": [ {
@@ -84,7 +84,7 @@ Bazaviy resurs `status`, `countType` va `reportedDateTime` ni, UZ Core `location
     } ] },
     "item": [ {
       "category": { "coding": [ { "system": "http://snomed.info/sct", "code": "278149003" } ] },
-      "quantity": { "value": 18.9, "unit": "L", "system": "http://unitsofmeasure.org", "code": "L" },
+      "quantity": { "value": 11, "unit": "L", "system": "http://unitsofmeasure.org", "code": "L" },
       "item": { "concept": { "coding": [ { "system": "http://snomed.info/sct", "code": "431069006" } ] } }
     } ]
   } ]

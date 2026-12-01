@@ -6,7 +6,7 @@ The elements below must always be present (mandatory) or must be supported when 
 
 #### Each Blood InventoryReport Must Have
 
-Each report has a status, count type, reported date and at least one inventory listing with a location and item status. Each item has a blood group and Rh category, quantity and product concept or inventory item reference. A difference requires an operation type and reason; a snapshot has neither.
+Each report has a status, count type, reported date and at least one inventory listing with a location and item status. Each item has a quantity, and a product type for a snapshot or a reference to the inventory item or blood product for a difference. A difference requires an operation type and reason; a snapshot has neither.
 
 #### Each Blood InventoryReport Must Support
 
@@ -17,9 +17,9 @@ Each report has a status, count type, reported date and at least one inventory l
 
 ### Building the JSON, step by step
 
-A snapshot identifies the product type in `item.concept`; a disposal identifies the specific unit being disposed of, as an InventoryItem in `item.reference`. To give the same stock both as a number of bags and as a volume, send one listing in bags and another in litres; both describe the same stock, so do not add them up. Do not send zero-quantity lines.
+A snapshot identifies the product type in `item.concept`; a disposal identifies the specific unit being disposed of, as an InventoryItem or BiologicallyDerivedProduct in `item.reference`. To give the same stock both as a number of bags and as a volume, send one listing in bags and another in litres; both describe the same stock, so do not add them up. Do not send zero-quantity lines.
 
-The UZ Core parent does not permit a direct PractitionerRole reference in `reporter`. Use the [reporter role extension](StructureDefinition-blood-inventory-reporter-role.html) on `reporter` for the role, optionally alongside a direct reference to the same practitioner.
+The UZ Core parent does not permit a direct PractitionerRole reference in `reporter`. Carry the role in the standard [alternate-reference](http://hl7.org/fhir/extensions/StructureDefinition-alternate-reference.html) extension on `reporter`, optionally alongside a direct reference to the same practitioner. Adding PractitionerRole to `reporter` is tracked at HL7 as [FHIR-60038](https://jira.hl7.org/browse/FHIR-60038).
 
 The complete reference instances are the [snapshot](InventoryReport-example-blood-inventory-snapshot.html) and [disposal](InventoryReport-example-blood-inventory-disposal.html) examples.
 
@@ -60,7 +60,7 @@ Add the blood group and Rh factor in `item.category`, the reporter's role in the
   "countType": "snapshot",
   "reportedDateTime": "2026-11-29T18:00:00+05:00",
   "reporter": { "extension": [ {
-    "url": "https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-reporter-role",
+    "url": "http://hl7.org/fhir/StructureDefinition/alternate-reference",
     "valueReference": { "reference": "PractitionerRole/[id]" }
   } ] },
   "inventoryListing": [ {
@@ -82,7 +82,7 @@ Add the blood group and Rh factor in `item.category`, the reporter's role in the
     } ] },
     "item": [ {
       "category": { "coding": [ { "system": "http://snomed.info/sct", "code": "278149003" } ] },
-      "quantity": { "value": 18.9, "unit": "L", "system": "http://unitsofmeasure.org", "code": "L" },
+      "quantity": { "value": 11, "unit": "L", "system": "http://unitsofmeasure.org", "code": "L" },
       "item": { "concept": { "coding": [ { "system": "http://snomed.info/sct", "code": "431069006" } ] } }
     } ]
   } ]

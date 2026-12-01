@@ -8,7 +8,7 @@ Blood InventoryReport описывает остатки и утилизацию 
 
 #### Каждый Blood InventoryReport должен содержать
 
-Статус, вид подсчёта, дату и хотя бы один список с местом хранения и состоянием. Каждая строка содержит группу крови с резус-фактором, количество и тип продукта или ссылку на товар. Для difference обязательны тип и причина операции; для snapshot они не заполняются.
+Статус, вид подсчёта, дату и хотя бы один список с местом хранения и состоянием. Каждая строка содержит количество, а также тип продукта для snapshot или ссылку на товар или продукт крови для difference. Для difference обязательны тип и причина операции; для snapshot они не заполняются.
 
 #### Каждый Blood InventoryReport должен поддерживать
 
@@ -19,9 +19,9 @@ Blood InventoryReport описывает остатки и утилизацию 
 
 ### Сборка JSON, шаг за шагом
 
-Для snapshot укажите тип продукта в `item.concept`; при утилизации укажите конкретную утилизируемую единицу как InventoryItem в `item.reference`. Чтобы передать один и тот же запас и в мешках, и в литрах, отправьте два списка, один в мешках и другой в литрах; оба описывают один запас, поэтому не складывайте их. Строки с нулевым количеством не передаются.
+Для snapshot укажите тип продукта в `item.concept`; при утилизации укажите конкретную утилизируемую единицу как InventoryItem или BiologicallyDerivedProduct в `item.reference`. Чтобы передать один и тот же запас и в мешках, и в литрах, отправьте два списка, один в мешках и другой в литрах; оба описывают один запас, поэтому не складывайте их. Строки с нулевым количеством не передаются.
 
-Родительский профиль UZ Core не допускает прямую ссылку на PractitionerRole в `reporter`. Укажите роль в [расширении reporter](StructureDefinition-blood-inventory-reporter-role.html), при необходимости вместе с прямой ссылкой на того же Practitioner.
+Родительский профиль UZ Core не допускает прямую ссылку на PractitionerRole в `reporter`. Укажите роль в стандартном расширении [alternate-reference](http://hl7.org/fhir/extensions/StructureDefinition-alternate-reference.html) на `reporter`, при необходимости вместе с прямой ссылкой на того же Practitioner. Добавление PractitionerRole в `reporter` отслеживается в HL7 как [FHIR-60038](https://jira.hl7.org/browse/FHIR-60038).
 
 Полные эталонные экземпляры - [остаток](InventoryReport-example-blood-inventory-snapshot.html) и [утилизация](InventoryReport-example-blood-inventory-disposal.html).
 
@@ -62,7 +62,7 @@ Blood InventoryReport описывает остатки и утилизацию 
   "countType": "snapshot",
   "reportedDateTime": "2026-11-29T18:00:00+05:00",
   "reporter": { "extension": [ {
-    "url": "https://dhp.uz/fhir/integrations/StructureDefinition/blood-inventory-reporter-role",
+    "url": "http://hl7.org/fhir/StructureDefinition/alternate-reference",
     "valueReference": { "reference": "PractitionerRole/[id]" }
   } ] },
   "inventoryListing": [ {
@@ -84,7 +84,7 @@ Blood InventoryReport описывает остатки и утилизацию 
     } ] },
     "item": [ {
       "category": { "coding": [ { "system": "http://snomed.info/sct", "code": "278149003" } ] },
-      "quantity": { "value": 18.9, "unit": "L", "system": "http://unitsofmeasure.org", "code": "L" },
+      "quantity": { "value": 11, "unit": "L", "system": "http://unitsofmeasure.org", "code": "L" },
       "item": { "concept": { "coding": [ { "system": "http://snomed.info/sct", "code": "431069006" } ] } }
     } ]
   } ]

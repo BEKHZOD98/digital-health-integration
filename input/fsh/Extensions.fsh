@@ -173,17 +173,6 @@ Context: ServiceRequest
 * value[x] 1..1
 * valueCodeableConcept from OrdersFundingResolutionVS (required)
 
-Extension: BloodInventoryReporterRole
-Id: blood-inventory-reporter-role
-Title: "Blood Inventory Reporter Role"
-Description: "The role of the person reporting a blood inventory report."
-Context: InventoryReport.reporter
-* ^status = #draft
-* ^experimental = true
-* extension 0..0
-* value[x] 1..1
-* value[x] only Reference(UZCorePractitionerRole)
-
 // dispensary registration (Д-учёт)
 Extension: DispensaryDiseaseEpisodicity
 Id: dispensary-disease-episodicity
