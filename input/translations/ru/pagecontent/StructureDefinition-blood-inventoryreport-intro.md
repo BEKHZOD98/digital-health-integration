@@ -19,9 +19,9 @@ Blood InventoryReport описывает остатки и утилизацию 
 
 ### Сборка JSON, шаг за шагом
 
-Для snapshot укажите тип продукта в `item.concept`, для утилизации difference - конкретный InventoryItem в `item.reference`. Мешки и литры передаются в отдельных списках и не суммируются. Строки с нулевым количеством не передаются.
+Для snapshot укажите тип продукта в `item.concept`; при утилизации укажите конкретную утилизируемую единицу как InventoryItem в `item.reference`. Чтобы передать один и тот же запас и в мешках, и в литрах, отправьте два списка, один в мешках и другой в литрах; оба описывают один запас, поэтому не складывайте их. Строки с нулевым количеством не передаются.
 
-Родительский профиль UZ Core не допускает прямую ссылку на PractitionerRole в `reporter`. Укажите роль в [расширении reporter](StructureDefinition-blood-inventory-reporter-role.html), при необходимости вместе с прямой ссылкой на того же Practitioner. Ссылка при утилизации должна указывать на конкретную единицу товара.
+Родительский профиль UZ Core не допускает прямую ссылку на PractitionerRole в `reporter`. Укажите роль в [расширении reporter](StructureDefinition-blood-inventory-reporter-role.html), при необходимости вместе с прямой ссылкой на того же Practitioner.
 
 Полные эталонные экземпляры - [остаток](InventoryReport-example-blood-inventory-snapshot.html) и [утилизация](InventoryReport-example-blood-inventory-disposal.html).
 

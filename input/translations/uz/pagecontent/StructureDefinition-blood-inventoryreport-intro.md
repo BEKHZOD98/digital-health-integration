@@ -19,9 +19,9 @@ Holat, hisob turi, hisobot vaqti va joy hamda holat ko'rsatilgan kamida bitta ro
 
 ### JSON ni bosqichma-bosqich qurish
 
-Snapshot uchun mahsulot turini `item.concept` da, utilizatsiya difference uchun aniq InventoryItem havolasini `item.reference` da bering. Paket va litrlar alohida ro'yxatlarda beriladi va qo'shilmaydi. Nol miqdorli satrlar yuborilmaydi.
+Snapshot uchun mahsulot turini `item.concept` da bering; utilizatsiyada esa utilizatsiya qilinayotgan aniq birlikni InventoryItem sifatida `item.reference` da ko'rsating. Bir xil zaxirani ham paketlarda, ham litrlarda berish uchun ikkita ro'yxat yuboring - biri paketlarda, ikkinchisi litrlarda; ikkalasi bir xil zaxirani tavsiflaydi, shuning uchun ularni qo'shmang. Nol miqdorli satrlar yuborilmaydi.
 
-UZ Core asosiy profili `reporter` da PractitionerRole ga bevosita havola qilishga ruxsat bermaydi. Rolni `reporter` dagi [kengaytmada](StructureDefinition-blood-inventory-reporter-role.html), zarur bo'lsa shu Practitioner ga bevosita havola bilan birga ko'rsating. Utilizatsiya havolasi aniq inventar birligini ko'rsatishi kerak.
+UZ Core asosiy profili `reporter` da PractitionerRole ga bevosita havola qilishga ruxsat bermaydi. Rolni `reporter` dagi [kengaytmada](StructureDefinition-blood-inventory-reporter-role.html), zarur bo'lsa shu Practitioner ga bevosita havola bilan birga ko'rsating.
 
 To'liq namunaviy nusxalar - [zaxira](InventoryReport-example-blood-inventory-snapshot.html) va [utilizatsiya](InventoryReport-example-blood-inventory-disposal.html) misollari.
 

@@ -17,9 +17,9 @@ Each report has a status, count type, reported date and at least one inventory l
 
 ### Building the JSON, step by step
 
-A snapshot identifies the product type in `item.concept`; a disposal difference identifies the individual inventory item in `item.reference`. Use separate listings for bags and litres and do not add their quantities together. Do not send zero-quantity lines.
+A snapshot identifies the product type in `item.concept`; a disposal identifies the specific unit being disposed of, as an InventoryItem in `item.reference`. To give the same stock both as a number of bags and as a volume, send one listing in bags and another in litres; both describe the same stock, so do not add them up. Do not send zero-quantity lines.
 
-The UZ Core parent does not permit a direct PractitionerRole reference in `reporter`. Use the [reporter role extension](StructureDefinition-blood-inventory-reporter-role.html) on `reporter` for the role, optionally alongside a direct reference to the same practitioner. An InventoryItem can identify a kind or an instance of stock: a disposal reference must identify the specific item being disposed of.
+The UZ Core parent does not permit a direct PractitionerRole reference in `reporter`. Use the [reporter role extension](StructureDefinition-blood-inventory-reporter-role.html) on `reporter` for the role, optionally alongside a direct reference to the same practitioner.
 
 The complete reference instances are the [snapshot](InventoryReport-example-blood-inventory-snapshot.html) and [disposal](InventoryReport-example-blood-inventory-disposal.html) examples.
 
