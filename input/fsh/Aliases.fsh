@@ -9,6 +9,7 @@ Alias: $audit-event-action = http://hl7.org/fhir/audit-event-action
 Alias: $birthcertificate = https://adliya.uz/identifier/birthcertificate
 Alias: $bodysite = http://hl7.org/fhir/ValueSet/body-site
 Alias: $bodySite-condition = http://hl7.org/fhir/ValueSet/body-site
+Alias: $blood-product-type-snomed-vs = https://terminology.dhp.uz/fhir/core/ValueSet/blood-product-type-snomed-vs
 Alias: $clinical-findings = http://hl7.org/fhir/ValueSet/clinical-findings
 Alias: $condition-clinical = http://terminology.hl7.org/CodeSystem/condition-clinical
 Alias: $condition-disease-course = http://hl7.org/fhir/StructureDefinition/condition-diseaseCourse

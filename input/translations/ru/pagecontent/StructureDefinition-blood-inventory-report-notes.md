@@ -16,4 +16,4 @@ If-Match: W/"2"
 ### Связанные материалы
 
 - [Служба крови](blood-service.html#stock)
-- [Группа крови и резус-фактор](ValueSet-blood-group-rh-vs.html), [тип продукта](ValueSet-blood-inventory-product-type-vs.html), [единицы](ValueSet-blood-inventory-unit-vs.html)
+- [Группа крови и резус-фактор](ValueSet-blood-group-rh-vs.html) и [типы продуктов крови](https://dhp.uz/fhir/core/ru/ValueSet-blood-product-type-snomed-vs.html)

@@ -16,4 +16,4 @@ Yangilashda serverdan olingan versiyani `If-Match` da yuboring. InventoryReport 
 ### Tegishli materiallar
 
 - [Qon xizmati](blood-service.html#stock)
-- [Qon guruhi va rezus](ValueSet-blood-group-rh-vs.html), [mahsulot turi](ValueSet-blood-inventory-product-type-vs.html), [birliklar](ValueSet-blood-inventory-unit-vs.html)
+- [Qon guruhi va rezus](ValueSet-blood-group-rh-vs.html) va [qon mahsulotlari turlari](https://dhp.uz/fhir/core/uz/ValueSet-blood-product-type-snomed-vs.html)

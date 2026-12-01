@@ -17,7 +17,7 @@ Description: "Blood service stock snapshots and disposal reports by storage loca
 * inventoryListing.item.category 0..1 MS
 * inventoryListing.item.category from BloodGroupRhVS (required)
 * inventoryListing.item.item only CodeableReference(UZCoreInventoryItem or UZCoreBiologicallyDerivedProduct)
-* inventoryListing.item.item from BloodInventoryProductTypeVS (required)
+* inventoryListing.item.item from $blood-product-type-snomed-vs (required)
 
 Invariant: bir-1
 Description: "A difference requires both an operation type and a reason"

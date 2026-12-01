@@ -16,4 +16,4 @@ Use the version received from the server in `If-Match` when updating. InventoryR
 ### Related
 
 - [Blood Service](blood-service.html#stock)
-- [Blood group and Rh factor](ValueSet-blood-group-rh-vs.html), [product type](ValueSet-blood-inventory-product-type-vs.html), and [units](ValueSet-blood-inventory-unit-vs.html)
+- [Blood group and Rh factor](ValueSet-blood-group-rh-vs.html) and [blood product types](https://dhp.uz/fhir/core/en/ValueSet-blood-product-type-snomed-vs.html)
