@@ -12,6 +12,8 @@
 
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html) (ранее Blood component processing operations): добавлен код контроля качества продукта крови.
 
+[Blood Service Registration Observation](StructureDefinition-blood-service-registration-observation.html): добавлены компоненты группы крови и резус-фактора, показанные в примере регистрации реципиента.
+
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): добавлены примеры контроля качества продукта крови в статусах active, completed и revoked и пример роли экспедитора PractitionerRole.
 
 [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) (ранее Form 066 Surgical Procedure) больше не относится только к форме 066 и профилирует также операции в [форме 003](form-003-mapping.html). Идентификатор и канонический URL профиля не изменились.

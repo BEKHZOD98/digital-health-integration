@@ -39,7 +39,7 @@ Usage: #example
 Instance: example-blood-recipient-registration
 InstanceOf: BloodServiceRegistrationObservation
 Title: "Example Blood Service Registration Observation - Recipient"
-Description: "Recipient registered with unspecified anaemia, linked to the registration encounter and registrar."
+Description: "Recipient registered with unspecified anaemia, blood group A and an illustrative Rh-positive result, linked to the registration encounter and registrar."
 Usage: #example
 * language = #uz
 * status = #final
@@ -51,6 +51,10 @@ Usage: #example
 * performer = Reference(example-blood-recipient-registrar)
 * component[diagnosis].code = $loinc#29308-4
 * component[diagnosis].valueCodeableConcept = $icd-10#D64.9 "Anaemia, unspecified"
+* component[bloodGroup].code = $loinc#883-9
+* component[bloodGroup].valueCodeableConcept = $sct#112144000
+* component[bloodRh].code = $loinc#10331-7
+* component[bloodRh].valueCodeableConcept = $sct#165747007
 
 Instance: example-blood-recipient-registration-encounter
 InstanceOf: UZCoreEncounter

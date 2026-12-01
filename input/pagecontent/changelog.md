@@ -12,6 +12,8 @@ DMED source code systems and [ConceptMaps](form-027-mapping.html) for Form 027 m
 
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html), formerly Blood component processing operations, adds a code for blood product quality control.
 
+[Blood Service Registration Observation](StructureDefinition-blood-service-registration-observation.html) adds blood group and Rh factor components, illustrated in the recipient registration example.
+
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html) adds active, completed and revoked blood product quality control examples and an expeditor PractitionerRole example.
 
 Form 003 sections and final diagnosis roles are optional, so a document carries only the data available, as in the new [partial example](Bundle-example-form-003-partial-inpatient-medical-record.html). The post-mortem conclusion uses LOINC `47046-8` "Summary of death note" instead of the autopsy report code, the onset-to-admission delay is excluded from the current DMED integration, and the annual hospitalization count includes the current stay. Encounter.identifier retains the inpatient medical record number in medical-record-number; the number is also preserved in the section narrative. Encounter.length carries the bed-day count rounded up. Height, weight and temperature without a measurement date go in the section narrative and the anesthesia method is a note on the surgery, so the anesthesia method code system and value set are removed.

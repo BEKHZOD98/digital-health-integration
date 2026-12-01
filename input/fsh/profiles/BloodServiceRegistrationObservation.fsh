@@ -37,7 +37,9 @@ Description: "Observation recording a person's registration with the blood servi
     donorCategory 0..1 MS and
     compensation 0..1 MS and
     donationType 0..1 MS and
-    diagnosis 0..1 MS
+    diagnosis 0..1 MS and
+    bloodGroup 0..1 MS and
+    bloodRh 0..1 MS
 
 * component[donorCategory] ^short = "Staff or reserve donor category"
 * component[donorCategory].code = BloodServiceObservationTypeCS#bsobs-0002-00001
@@ -58,3 +60,13 @@ Description: "Observation recording a person's registration with the blood servi
 * component[diagnosis].code = $loinc#29308-4
 * component[diagnosis].value[x] only CodeableConcept
 * component[diagnosis].valueCodeableConcept from $icd-10-vs (required)
+
+* component[bloodGroup] ^short = "Blood group (ABO)"
+* component[bloodGroup].code = $loinc#883-9
+* component[bloodGroup].value[x] only CodeableConcept
+* component[bloodGroup].valueCodeableConcept from $blood-group-vs (required)
+
+* component[bloodRh] ^short = "Rh factor"
+* component[bloodRh].code = $loinc#10331-7
+* component[bloodRh].value[x] only CodeableConcept
+* component[bloodRh].valueCodeableConcept from $blood-rh-vs (required)
