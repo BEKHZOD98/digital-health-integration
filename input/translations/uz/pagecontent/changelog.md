@@ -20,6 +20,8 @@
 
 Qo'llanma sahifalari [DHP dasturchilar hujjatlari](https://docs.dhp.uz/uz/) uslubida bezatilgan: Onest va JetBrains Mono shriftlari, DHP yashil ranglari va logotipi, yangilangan sarlavha, menyu, jadvallar, eslatmalar va nusxa olish tugmasi bilan kod bloklari. Sarlavhadagi mavzu menyusi yorug', qorong'i yoki tizimdagidek mavzuni tanlaydi.
 
+[ServiceRequest referral purposes](ValueSet-orders-service-request-referral-purpose-vs.html) qiymatlar to'plamiga UZ Core tarjima qo'shimchasi bilan SNOMED CT `11429006` «Consultation» kodi qo'shildi.
+
 [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) (avvalgi nomi Form 066 Surgical Procedure) endi faqat 066-shaklga tegishli emas va [003-shakl](form-003-mapping.html)dagi operatsiyalarni ham profillaydi. Profilning id va kanonik URL manzili o'zgarmagan.
 
 #### Hujjatlashtirish

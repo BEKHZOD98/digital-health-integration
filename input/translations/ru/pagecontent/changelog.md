@@ -10,6 +10,8 @@
 
 #### Изменено
 
+[ServiceRequest referral purposes](ValueSet-orders-service-request-referral-purpose-vs.html) включает код SNOMED CT `11429006` «Consultation» с дополнением переводов UZ Core.
+
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html) (ранее Blood component processing operations): добавлен код контроля качества продукта крови.
 
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): добавлены примеры контроля качества продукта крови в статусах active, completed и revoked и пример роли экспедитора PractitionerRole.
