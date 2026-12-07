@@ -1,3 +1,9 @@
+### In development
+
+#### Changed
+
+[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) are updated from the supplied DHP list; 48 codes absent from it are removed. The new [DMED source codes](CodeSystem-dmed-orders-service-request-basis-cs.html) and [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) map DMED treatment bases to DHP codes.
+
 ### Version 0.14.0
 
 #### Added
@@ -21,8 +27,6 @@ DMED source code systems and [ConceptMaps](form-027-mapping.html) for Form 027 m
 [Form 003](StructureDefinition-form-003-inpatient-medical-record-composition.html) sections and final diagnosis roles are optional, so a document carries only the data available, as in the new [partial example](Bundle-example-form-003-partial-inpatient-medical-record.html). The post-mortem conclusion uses LOINC `47046-8` "Summary of death note" instead of the autopsy report code, the onset-to-admission delay is excluded from the current DMED integration, and the annual hospitalization count includes the current stay. Encounter.identifier retains the inpatient medical record number in medical-record-number; the number is also preserved in the section narrative. Encounter.length carries the bed-day count rounded up. Height, weight and temperature without a measurement date go in the section narrative and the anesthesia method is a note on the surgery, so the anesthesia method code system and value set are removed. The administrative information section can also reference a Coverage for the payment type, and admission screening results use the [Positive / Negative Result](ValueSet-positive-negative-result-vs.html) value set.
 
 [Form 027](StructureDefinition-form-027-medical-record-extract-composition.html) uses `emdoc-0010-0106` for both outpatient and inpatient extracts, and `Encounter.class` (`AMB` or `IMP`) tells them apart. The fixed `type` no longer carries the old display "Extract from inpatient medical record". Item 1 is the patient's Med ID, the outpatient visit is identified in the new [medical case number](NamingSystem-medical-case-number-system.html) system instead of the medical record number system, and background and competing diagnoses are sent alongside the three printed roles. The hospitalization request carries the assigned inpatient medical record number when available, the receiving hospital and department in `performer` and the treatment setting as an order detail.
-
-[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) are updated from the supplied DHP list; 48 codes absent from it are removed. The new [DMED source codes](CodeSystem-dmed-orders-service-request-basis-cs.html) and [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) map DMED treatment bases to DHP codes.
 
 [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html), formerly Form 066 Surgical Procedure, is no longer specific to form 066 and also profiles the operations in [form 003](form-003-mapping.html). Its id and canonical URL are unchanged.
 

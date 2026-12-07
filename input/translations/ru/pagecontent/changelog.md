@@ -1,3 +1,9 @@
+### В разработке
+
+#### Изменено
+
+[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) обновлены по предоставленному списку DHP; 48 кодов, которых в нём нет, удалены. Новые [исходные коды DMED](CodeSystem-dmed-orders-service-request-basis-cs.html) и [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) сопоставляют основания лечения DMED с кодами DHP.
+
 ### Версия 0.14.0
 
 #### Добавлено
@@ -15,8 +21,6 @@
 [Blood Service Operations](CodeSystem-blood-component-processing-cs.html) (ранее Blood component processing operations): добавлен код контроля качества продукта крови.
 
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): добавлены примеры контроля качества продукта крови в статусах active, completed и revoked и пример роли экспедитора PractitionerRole.
-
-[ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) ????????? ?? ???????????????? ?????? DHP; 48 ????????????? ? ??? ????? ???????. ????? [???????? ???? DMED](CodeSystem-dmed-orders-service-request-basis-cs.html) ? [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) ???????????? ????????? ??????? DMED ? ?????? DHP.
 
 [Surgical procedure](StructureDefinition-form-066-surgical-procedure.html) (ранее Form 066 Surgical Procedure) больше не относится только к форме 066 и профилирует также операции в [форме 003](form-003-mapping.html). Идентификатор и канонический URL профиля не изменились.
 
