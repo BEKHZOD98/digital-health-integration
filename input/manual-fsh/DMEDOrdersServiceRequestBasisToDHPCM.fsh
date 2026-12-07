@@ -221,14 +221,14 @@ Description: "Maps DMED ServiceRequest treatment basis codes to DHP treatment ba
 * group[=].element[=].target[=].display = "Oyoqlarning 4 smdan ortiq kaltaligi va deformatsiyasi (operativ davo maqsadida)"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #43
-* group[=].element[=].display = "Suyaklarda tayanch harakat tizimi faoliyatini buzuvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli o‘riqlar (operativ davo maqsadida)"
+* group[=].element[=].display = "Suyaklarda tayanch harakat tizimi faoliyatini buzuvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli og‘riqlar (operativ davo maqsadida)"
 * group[=].element[=].target[+].code = #basis-0001-00043
-* group[=].element[=].target[=].display = "Suyaklarda tayanch harakat tizimi faoliyatini buzuvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli o‘riqlar (operativ davo maqsadida)"
+* group[=].element[=].target[=].display = "Suyaklarda tayanch harakat tizimi faoliyatini buzuvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli og‘riqlar (operativ davo maqsadida)"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #44
-* group[=].element[=].display = "Suyaklarda tayanch harakat tizimi faoliyatini keskin chegaralanishiga sabab bo'luvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli o‘riqlar (operativ davo maqsadida)"
+* group[=].element[=].display = "Suyaklarda tayanch harakat tizimi faoliyatini keskin chegaralanishiga sabab bo'luvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli og‘riqlar (operativ davo maqsadida)"
 * group[=].element[=].target[+].code = #basis-0001-00044
-* group[=].element[=].target[=].display = "Suyaklarda tayanch harakat tizimi faoliyatini keskin chegaralanishiga sabab bo'luvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli o‘riqlar (operativ davo maqsadida)"
+* group[=].element[=].target[=].display = "Suyaklarda tayanch harakat tizimi faoliyatini keskin chegaralanishiga sabab bo'luvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli og‘riqlar (operativ davo maqsadida)"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #45
 * group[=].element[=].display = "Umurtqa pog'onasi III darajali deformatsiyasi (fizioterapevtik muolajalar; metall moslamani oldirish; operativ davo maqsadida)"
@@ -311,19 +311,19 @@ Description: "Maps DMED ServiceRequest treatment basis codes to DHP treatment ba
 * group[=].element[=].target[=].display = "Implantning ko'chishi, organizmning implantga nisbatan reaktivligi natijasida tizza bo'g'imi nostabilligiing retsidivi (operativ davo maqsadida)"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #61
-* group[=].element[=].display = "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yalli’lanishlari - konservativ terapiya; operativ davo maqsadida"
+* group[=].element[=].display = "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yallig‘lanishlari - konservativ terapiya; operativ davo maqsadida"
 * group[=].element[=].target[+].code = #basis-0001-00061
-* group[=].element[=].target[=].display = "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yalli’lanishlari - konservativ terapiya; operativ davo maqsadida"
+* group[=].element[=].target[=].display = "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yallig‘lanishlari - konservativ terapiya; operativ davo maqsadida"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #62
-* group[=].element[=].display = "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi, tez-tez qaytalanuvchi, konservativ davo samarasiz bo'lgan bo'g'im xaltasining yalli’lanishlari - operativ davo maqsadida"
+* group[=].element[=].display = "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi, tez-tez qaytalanuvchi, konservativ davo samarasiz bo'lgan bo'g'im xaltasining yallig‘lanishlari - operativ davo maqsadida"
 * group[=].element[=].target[+].code = #basis-0001-00062
-* group[=].element[=].target[=].display = "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi, tez-tez qaytalanuvchi, konservativ davo samarasiz bo'lgan bo'g'im xaltasining yalli’lanishlari - operativ davo maqsadida"
+* group[=].element[=].target[=].display = "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi, tez-tez qaytalanuvchi, konservativ davo samarasiz bo'lgan bo'g'im xaltasining yallig‘lanishlari - operativ davo maqsadida"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #63
-* group[=].element[=].display = "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yalli’lanishlari - konservativ terapiya, operativ davo maqsadida"
+* group[=].element[=].display = "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yallig‘lanishlari - konservativ terapiya, operativ davo maqsadida"
 * group[=].element[=].target[+].code = #basis-0001-00063
-* group[=].element[=].target[=].display = "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yalli’lanishlari - konservativ terapiya, operativ davo maqsadida"
+* group[=].element[=].target[=].display = "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yallig‘lanishlari - konservativ terapiya, operativ davo maqsadida"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #64
 * group[=].element[=].display = "Yelka suyagi boshchasining odatiy chiqishi (aylantiruvchi manjetaning jarohati bilan) - operativ davo maqsadida"
@@ -381,14 +381,14 @@ Description: "Maps DMED ServiceRequest treatment basis codes to DHP treatment ba
 * group[=].element[=].target[=].display = "Implant mavjud bo'lgan holatda suyaklarning sinishi, kuchli deformatciya rivojlanishi (operativ davo maqsadida)"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #75
-* group[=].element[=].display = "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'imdagi kuchli o‘riqlar sababli bo'g'im faoliyatining buzilishi (operativ davo maqsadida)"
+* group[=].element[=].display = "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'imdagi kuchli og‘riqlar sababli bo'g'im faoliyatining buzilishi (operativ davo maqsadida)"
 * group[=].element[=].target[+].code = #basis-0001-00075
-* group[=].element[=].target[=].display = "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'imdagi kuchli o‘riqlar sababli bo'g'im faoliyatining buzilishi (operativ davo maqsadida)"
+* group[=].element[=].target[=].display = "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'imdagi kuchli og‘riqlar sababli bo'g'im faoliyatining buzilishi (operativ davo maqsadida)"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #76
-* group[=].element[=].display = "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'im yuzalarining yemirilishi, bo'g'imdagi kuchli o‘riqlar sababli bo'g'im faoliyatining keskin buzilishi (operativ davo maqsadida)"
+* group[=].element[=].display = "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'im yuzalarining yemirilishi, bo'g'imdagi kuchli og‘riqlar sababli bo'g'im faoliyatining keskin buzilishi (operativ davo maqsadida)"
 * group[=].element[=].target[+].code = #basis-0001-00076
-* group[=].element[=].target[=].display = "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'im yuzalarining yemirilishi, bo'g'imdagi kuchli o‘riqlar sababli bo'g'im faoliyatining keskin buzilishi (operativ davo maqsadida)"
+* group[=].element[=].target[=].display = "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'im yuzalarining yemirilishi, bo'g'imdagi kuchli og‘riqlar sababli bo'g'im faoliyatining keskin buzilishi (operativ davo maqsadida)"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #77
 * group[=].element[=].display = "Qo'l va oyoqlar faoliyatining yengil buzilishga olib keluvchi deformatsiyalar, kuyish oqibatidagi chandiqli jarayon keltirib chiqargan kontrakturalar, bo'g'imlarning nuqsonli holda harakatsiz holga kelishi (operativ davo maqsadida). Tibbiy reabilitatsiya"
@@ -451,9 +451,9 @@ Description: "Maps DMED ServiceRequest treatment basis codes to DHP treatment ba
 * group[=].element[=].target[=].display = "Skolioz, kifozda umurtqaga o'rnatilgan ichki moslamalar sinishi (operatsiyadan keyingi reabilitatsiya, metall moslamalarni olish, operativ davo maqsadida)"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #89
-* group[=].element[=].display = "Skolioz, kifozda umurtqaga o'rnatilgan ichki moslamalar sinishi bilan bo‘liq mexanik asoratlar natijasida deformatsiyalar retsidivi (operativ davo maqsadida)"
+* group[=].element[=].display = "Skolioz, kifozda umurtqaga o'rnatilgan ichki moslamalar sinishi bilan bog‘liq mexanik asoratlar natijasida deformatsiyalar retsidivi (operativ davo maqsadida)"
 * group[=].element[=].target[+].code = #basis-0001-00089
-* group[=].element[=].target[=].display = "Skolioz, kifozda umurtqaga o'rnatilgan ichki moslamalar sinishi bilan bo‘liq mexanik asoratlar natijasida deformatsiyalar retsidivi (operativ davo maqsadida)"
+* group[=].element[=].target[=].display = "Skolioz, kifozda umurtqaga o'rnatilgan ichki moslamalar sinishi bilan bog‘liq mexanik asoratlar natijasida deformatsiyalar retsidivi (operativ davo maqsadida)"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #90
 * group[=].element[=].display = "O'rta darajadagi deformatsiyalar, nafas olish funktsiyasining qisman buzilishi. Ko'krakning chuqur deformatsiyalari (operatsiyadan keyingi reabilitatsiya, metall moslamalarni olish, operativ davo maqsadida)"
@@ -611,9 +611,9 @@ Description: "Maps DMED ServiceRequest treatment basis codes to DHP treatment ba
 * group[=].element[=].target[=].display = "Dum suyagini olib tashlash operatsiyasi"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #121
-* group[=].element[=].display = "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida o‘riqlar, harakat amplitudasining 90° gacha cheklanishi, o‘riqlar vaqtincha bezovta qilishi"
+* group[=].element[=].display = "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida og‘riqlar, harakat amplitudasining 90° gacha cheklanishi, og‘riqlar vaqtincha bezovta qilishi"
 * group[=].element[=].target[+].code = #basis-0001-00121
-* group[=].element[=].target[=].display = "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida o‘riqlar, harakat amplitudasining 90° gacha cheklanishi, o‘riqlar vaqtincha bezovta qilishi"
+* group[=].element[=].target[=].display = "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida og‘riqlar, harakat amplitudasining 90° gacha cheklanishi, og‘riqlar vaqtincha bezovta qilishi"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #122
 * group[=].element[=].display = "Yelka bo'g'imidagi og'riqlarni xarkat paytida kuchayib borishi, xarakatlar amplitudasi keskin kamaishi (>90°), va konservativ davodan ijobiy o'zgarishlar kuzatilmanligi. Operativ davo maqsadida"
@@ -621,9 +621,9 @@ Description: "Maps DMED ServiceRequest treatment basis codes to DHP treatment ba
 * group[=].element[=].target[=].display = "Yelka bo'g'imidagi og'riqlarni xarkat paytida kuchayib borishi, xarakatlar amplitudasi keskin kamaishi (>90°), va konservativ davodan ijobiy o'zgarishlar kuzatilmanligi. Operativ davo maqsadida"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #123
-* group[=].element[=].display = "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida o‘riqlar, xarakat amplitudasining 90° gacha cheklanishi, o‘riqlar vaqtincha bezovta qilishi"
+* group[=].element[=].display = "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida og‘riqlar, xarakat amplitudasining 90° gacha cheklanishi, og‘riqlar vaqtincha bezovta qilishi"
 * group[=].element[=].target[+].code = #basis-0001-00123
-* group[=].element[=].target[=].display = "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida o‘riqlar, xarakat amplitudasining 90° gacha cheklanishi, o‘riqlar vaqtincha bezovta qilishi"
+* group[=].element[=].target[=].display = "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida og‘riqlar, xarakat amplitudasining 90° gacha cheklanishi, og‘riqlar vaqtincha bezovta qilishi"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #124
 * group[=].element[=].display = "Yelka bo'g'imidagi og'riqlarni xarkat paytida kuchayib borishi, xarakatlar amplitudasi keskin kamayishi (>90°), va konservativ davodan ijobiy o'zgarishlar kuzatilmanligi. Operativ davo maqsadida."
@@ -641,24 +641,24 @@ Description: "Maps DMED ServiceRequest treatment basis codes to DHP treatment ba
 * group[=].element[=].target[=].display = "Endoprotezga organizmning reaktivligi, atrof yumshoq to'qimalarning bo'g'imgacha kirib borgan yallig'lanishi (operativ davo maqsadida)"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #127
-* group[=].element[=].display = "Suyaklar va bo'g'im to‘aylari xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
+* group[=].element[=].display = "Suyaklar va bo'g'im tog‘aylari xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
 * group[=].element[=].target[+].code = #basis-0001-00127
-* group[=].element[=].target[=].display = "Suyaklar va bo'g'im to‘aylari xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
+* group[=].element[=].target[=].display = "Suyaklar va bo'g'im tog‘aylari xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #128
-* group[=].element[=].display = "Suyaklar va bo'g'im to‘aylari xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti"
+* group[=].element[=].display = "Suyaklar va bo'g'im tog‘aylari xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti"
 * group[=].element[=].target[+].code = #basis-0001-00128
-* group[=].element[=].target[=].display = "Suyaklar va bo'g'im to‘aylari xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti"
+* group[=].element[=].target[=].display = "Suyaklar va bo'g'im tog‘aylari xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #129
-* group[=].element[=].display = "Yo‘ to'qima xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
+* group[=].element[=].display = "Yog‘ to'qima xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
 * group[=].element[=].target[+].code = #basis-0001-00129
-* group[=].element[=].target[=].display = "Yo‘ to'qima xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
+* group[=].element[=].target[=].display = "Yog‘ to'qima xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #130
-* group[=].element[=].display = "Yo‘ to'qima xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti"
+* group[=].element[=].display = "Yog‘ to'qima xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti"
 * group[=].element[=].target[+].code = #basis-0001-00130
-* group[=].element[=].target[=].display = "Yo‘ to'qima xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti"
+* group[=].element[=].target[=].display = "Yog‘ to'qima xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #131
 * group[=].element[=].display = "Biriktiruvchi va boshqa yumshoq to'qimalarning bo'lak xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
@@ -1106,9 +1106,9 @@ Description: "Maps DMED ServiceRequest treatment basis codes to DHP treatment ba
 * group[=].element[=].target[=].display = "Birlamchi konservativ, simtomatik davo"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #220
-* group[=].element[=].display = "Xalqum, til sohasidagi va qaytalanuvchi angionevrotik shishlar. Kasallikka to'’ri tashxis qo'yish maqsadida keng ko'lamli tekshirish, etiotrop davolash"
+* group[=].element[=].display = "Xalqum, til sohasidagi va qaytalanuvchi angionevrotik shishlar. Kasallikka to‘g‘ri tashxis qo'yish maqsadida keng ko'lamli tekshirish, etiotrop davolash"
 * group[=].element[=].target[+].code = #basis-0001-00220
-* group[=].element[=].target[=].display = "Xalqum, til sohasidagi va qaytalanuvchi angionevrotik shishlar. Kasallikka to'’ri tashxis qo'yish maqsadida keng ko'lamli tekshirish, etiotrop davolash"
+* group[=].element[=].target[=].display = "Xalqum, til sohasidagi va qaytalanuvchi angionevrotik shishlar. Kasallikka to‘g‘ri tashxis qo'yish maqsadida keng ko'lamli tekshirish, etiotrop davolash"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #221
 * group[=].element[=].display = "O'rta Og'ir va Og'ir persistik kechishi qo'zish davri va (yoki) yondosh kasalliklar bilan birga kelganda"
@@ -1586,14 +1586,14 @@ Description: "Maps DMED ServiceRequest treatment basis codes to DHP treatment ba
 * group[=].element[=].target[=].display = "Anamnezida boshqa infektsiyaga qarshi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #316
-* group[=].element[=].display = "Anamnezida mahalliy o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
+* group[=].element[=].display = "Anamnezida mahalliy og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
 * group[=].element[=].target[+].code = #basis-0001-00316
-* group[=].element[=].target[=].display = "Anamnezida mahalliy o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
+* group[=].element[=].target[=].display = "Anamnezida mahalliy og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #317
-* group[=].element[=].display = "Anamnezida mahalliy o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
+* group[=].element[=].display = "Anamnezida mahalliy og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
 * group[=].element[=].target[+].code = #basis-0001-00317
-* group[=].element[=].target[=].display = "Anamnezida mahalliy o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
+* group[=].element[=].target[=].display = "Anamnezida mahalliy og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #318
 * group[=].element[=].display = "Anamnezida narkotik dori vositalariga nisbatan kuzatilgan allergiya"
@@ -1606,14 +1606,14 @@ Description: "Maps DMED ServiceRequest treatment basis codes to DHP treatment ba
 * group[=].element[=].target[=].display = "Anamnezida narkotik dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #320
-* group[=].element[=].display = "Anamnezida o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
+* group[=].element[=].display = "Anamnezida og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
 * group[=].element[=].target[+].code = #basis-0001-00320
-* group[=].element[=].target[=].display = "Anamnezida o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
+* group[=].element[=].target[=].display = "Anamnezida og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #321
-* group[=].element[=].display = "Anamnezida o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
+* group[=].element[=].display = "Anamnezida og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
 * group[=].element[=].target[+].code = #basis-0001-00321
-* group[=].element[=].target[=].display = "Anamnezida o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
+* group[=].element[=].target[=].display = "Anamnezida og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
 * group[=].element[=].target[=].relationship = #equivalent
 * group[=].element[+].code = #322
 * group[=].element[=].display = "Anamnezida zardob va vaktsinalarga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"

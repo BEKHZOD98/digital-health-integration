@@ -214,12 +214,12 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Укорочение и деформация ног более чем на 4 см (для проведения оперативного лечения)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Shortening and deformity of the legs by more than 4 cm (for surgical treatment)"
-* #basis-0001-00043 "Suyaklarda tayanch harakat tizimi faoliyatini buzuvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli o‘riqlar (operativ davo maqsadida)"
+* #basis-0001-00043 "Suyaklarda tayanch harakat tizimi faoliyatini buzuvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli og‘riqlar (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Наличие крупных или множественных опухолей и деформаций костей, нарушающих функционирование опорно-двигательного аппарата, сильная боль (для хирургического лечения)."
   * ^designation[+].language = #en
   * ^designation[=].value = "Large or multiple bone tumors and deformities impairing musculoskeletal function, severe pain (for surgical treatment)."
-* #basis-0001-00044 "Suyaklarda tayanch harakat tizimi faoliyatini keskin chegaralanishiga sabab bo'luvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli o‘riqlar (operativ davo maqsadida)"
+* #basis-0001-00044 "Suyaklarda tayanch harakat tizimi faoliyatini keskin chegaralanishiga sabab bo'luvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli og‘riqlar (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Наличие крупных или множественных опухолей и деформаций костей, нарушающих функционирование опорно-двигательного аппарата, сильная боль (для хирургического лечения)."
   * ^designation[+].language = #en
@@ -304,17 +304,17 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Рецидив нестабильности коленного сустава вследствие миграции имплантата, реактивности организма на имплантат (с целью оперативного лечения)."
   * ^designation[+].language = #en
   * ^designation[=].value = "Recurrent knee joint instability due to implant migration or body reaction to the implant (for surgical treatment)."
-* #basis-0001-00061 "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yalli’lanishlari - konservativ terapiya; operativ davo maqsadida"
+* #basis-0001-00061 "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yallig‘lanishlari - konservativ terapiya; operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Воспаление суставной капсулы, вызывающее ограничение функции сустава как осложнение определенных заболеваний или травм коленного и других суставов, – консервативное лечение; с целью хирургического лечения."
   * ^designation[+].language = #en
   * ^designation[=].value = "Inflammation of the joint capsule causing limited joint function as a complication of specific diseases or injuries of the knee and other joints — conservative treatment; for surgical treatment."
-* #basis-0001-00062 "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi, tez-tez qaytalanuvchi, konservativ davo samarasiz bo'lgan bo'g'im xaltasining yalli’lanishlari - operativ davo maqsadida"
+* #basis-0001-00062 "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi, tez-tez qaytalanuvchi, konservativ davo samarasiz bo'lgan bo'g'im xaltasining yallig‘lanishlari - operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Воспаление суставной капсулы, являющееся осложнением специфических заболеваний или травм коленного и других суставов, приводит к ограничению функции сустава, часто рецидивирует, а консервативное лечение неэффективно – в этом случае требуется хирургическое вмешательство."
   * ^designation[+].language = #en
   * ^designation[=].value = "Inflammation of the joint capsule as a complication of specific diseases or injuries of the knee and other joints, leading to limited joint function, frequently recurring and refractory to conservative treatment — surgical intervention is required."
-* #basis-0001-00063 "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yalli’lanishlari - konservativ terapiya, operativ davo maqsadida"
+* #basis-0001-00063 "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yallig‘lanishlari - konservativ terapiya, operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Воспаление суставной капсулы, вызывающее ограничение функции сустава как осложнение определенных заболеваний или травм коленного и других суставов, требует консервативного лечения и хирургического вмешательства."
   * ^designation[+].language = #en
@@ -374,12 +374,12 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Переломы костей и выраженные деформации при наличии имплантатов (для хирургического лечения)"
   * ^designation[+].language = #en
   * ^designation[=].value = "Bone fractures and marked deformities in the presence of implants (for surgical treatment)"
-* #basis-0001-00075 "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'imdagi kuchli o‘riqlar sababli bo'g'im faoliyatining buzilishi (operativ davo maqsadida)"
+* #basis-0001-00075 "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'imdagi kuchli og‘riqlar sababli bo'g'im faoliyatining buzilishi (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неудобные контрактуры суставов, дисфункция суставов вследствие сильной боли в суставе (для целей оперативного лечения)."
   * ^designation[+].language = #en
   * ^designation[=].value = "Joint contractures in a non-functional position, joint dysfunction due to severe joint pain (for surgical treatment)."
-* #basis-0001-00076 "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'im yuzalarining yemirilishi, bo'g'imdagi kuchli o‘riqlar sababli bo'g'im faoliyatining keskin buzilishi (operativ davo maqsadida)"
+* #basis-0001-00076 "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'im yuzalarining yemirilishi, bo'g'imdagi kuchli og‘riqlar sababli bo'g'im faoliyatining keskin buzilishi (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Контрактуры суставов в неудобном положении, эрозия суставных поверхностей, выраженная дисфункция суставов вследствие сильной боли в суставе (для целей оперативного лечения)."
   * ^designation[+].language = #en
@@ -444,7 +444,7 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Перелом внутренних имплантатов, установленных в позвоночник при сколиозе, кифозе (в целях послеоперационной реабилитации, удаления металлических имплантатов, хирургического лечения)."
   * ^designation[+].language = #en
   * ^designation[=].value = "Fracture of internal implants placed in the spine for scoliosis or kyphosis (for postoperative rehabilitation, removal of metal implants, surgical treatment)."
-* #basis-0001-00089 "Skolioz, kifozda umurtqaga o'rnatilgan ichki moslamalar sinishi bilan bo‘liq mexanik asoratlar natijasida deformatsiyalar retsidivi (operativ davo maqsadida)"
+* #basis-0001-00089 "Skolioz, kifozda umurtqaga o'rnatilgan ichki moslamalar sinishi bilan bog‘liq mexanik asoratlar natijasida deformatsiyalar retsidivi (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Рецидив деформаций вследствие механических осложнений, связанных с переломом внутренних имплантатов, установленных в позвоночник при сколиозе и кифозе (с целью хирургического лечения)."
   * ^designation[+].language = #en
@@ -604,7 +604,7 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "хирургическое удаление копчика"
   * ^designation[+].language = #en
   * ^designation[=].value = "Surgical removal of the coccyx"
-* #basis-0001-00121 "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida o‘riqlar, harakat amplitudasining 90° gacha cheklanishi, o‘riqlar vaqtincha bezovta qilishi"
+* #basis-0001-00121 "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida og‘riqlar, harakat amplitudasining 90° gacha cheklanishi, og‘riqlar vaqtincha bezovta qilishi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Кальцифицирующий тендинит плечевого сустава. Тендинит длинной головки двуглавой мышцы плеча. Боль в плечевом суставе, ограничение амплитуды движений до 90°, временный дискомфорт или боль."
   * ^designation[+].language = #en
@@ -614,7 +614,7 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Боль в плечевом суставе усиливается при движении, амплитуда движений резко уменьшается (>90°), а при консервативном лечении наблюдаются положительные изменения. Целью оперативного лечения является..."
   * ^designation[+].language = #en
   * ^designation[=].value = "Shoulder pain increases with movement, range of motion is sharply reduced (>90°), with positive response to conservative treatment. For surgical treatment."
-* #basis-0001-00123 "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida o‘riqlar, xarakat amplitudasining 90° gacha cheklanishi, o‘riqlar vaqtincha bezovta qilishi"
+* #basis-0001-00123 "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida og‘riqlar, xarakat amplitudasining 90° gacha cheklanishi, og‘riqlar vaqtincha bezovta qilishi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Кальцифицирующий тендинит плечевого сустава. Тендинит длинной головки двуглавой мышцы плеча. Боль в плечевом суставе, ограничение амплитуды движений до 90°, временный дискомфорт или боль."
   * ^designation[+].language = #en
@@ -634,22 +634,22 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Реактивность организма на эндопротез, воспаление окружающих мягких тканей, проникшее в сустав (для целей оперативного лечения)."
   * ^designation[+].language = #en
   * ^designation[=].value = "Body reaction to the endoprosthesis, inflammation of surrounding soft tissues extending into the joint (for surgical treatment)."
-* #basis-0001-00127 "Suyaklar va bo'g'im to‘aylari xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
+* #basis-0001-00127 "Suyaklar va bo'g'im tog‘aylari xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Диагностика доброкачественных опухолей костей и суставов. Консервативное и оперативное лечение. Реабилитация."
   * ^designation[+].language = #en
   * ^designation[=].value = "Diagnosis of benign tumors of bones and joints. Conservative and surgical treatment. Rehabilitation."
-* #basis-0001-00128 "Suyaklar va bo'g'im to‘aylari xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti"
+* #basis-0001-00128 "Suyaklar va bo'g'im tog‘aylari xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Высокотехнологичная, малоинвазивная реконструктивная хирургия при лечении доброкачественных опухолей костей и суставов."
   * ^designation[+].language = #en
   * ^designation[=].value = "High-tech, minimally invasive reconstructive surgery for treatment of benign tumors of bones and joints."
-* #basis-0001-00129 "Yo‘ to'qima xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
+* #basis-0001-00129 "Yog‘ to'qima xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Диагностика доброкачественной опухоли жировой ткани. Консервативное и оперативное лечение. Реабилитация."
   * ^designation[+].language = #en
   * ^designation[=].value = "Diagnosis of benign adipose tissue tumor. Conservative and surgical treatment. Rehabilitation."
-* #basis-0001-00130 "Yo‘ to'qima xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti"
+* #basis-0001-00130 "Yog‘ to'qima xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Высокотехнологичная, малоинвазивная реконструктивная хирургия при лечении доброкачественной опухоли жировой ткани."
   * ^designation[+].language = #en
@@ -1099,7 +1099,7 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Первичное консервативное, симптоматическое лечение"
   * ^designation[+].language = #en
   * ^designation[=].value = "Primary conservative, symptomatic treatment"
-* #basis-0001-00220 "Xalqum, til sohasidagi va qaytalanuvchi angionevrotik shishlar. Kasallikka to'’ri tashxis qo'yish maqsadida keng ko'lamli tekshirish, etiotrop davolash"
+* #basis-0001-00220 "Xalqum, til sohasidagi va qaytalanuvchi angionevrotik shishlar. Kasallikka to‘g‘ri tashxis qo'yish maqsadida keng ko'lamli tekshirish, etiotrop davolash"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Рецидивирующие ангионевротические отеки в области гортани, языка. Комплексное обследование и этиотропное лечение с целью постановки правильного диагноза заболевания"
   * ^designation[+].language = #en
@@ -1579,12 +1579,12 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Наличие в анамнезе аллергии на другие противоинфекционные препараты. Молекулярно-аллергологическое обследование, консервативное, симптоматическое лечение, таргетная терапия, реабилитационные мероприятия."
   * ^designation[+].language = #en
   * ^designation[=].value = "Personal history of allergy to other anti-infective agents. Molecular allergy testing, conservative and symptomatic treatment, targeted therapy, rehabilitation measures."
-* #basis-0001-00316 "Anamnezida mahalliy o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
+* #basis-0001-00316 "Anamnezida mahalliy og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
   * ^designation[0].language = #ru
   * ^designation[=].value = "В анамнезе аллергия на местные обезболивающие. Консервативное, симптоматическое лечение, реабилитационные процедуры."
   * ^designation[+].language = #en
   * ^designation[=].value = "Personal history of allergy to local anesthetics. Conservative, symptomatic treatment, rehabilitation procedures."
-* #basis-0001-00317 "Anamnezida mahalliy o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
+* #basis-0001-00317 "Anamnezida mahalliy og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Анамнез аллергии на местные обезболивающие. Молекулярно-аллергологическое обследование, консервативное, симптоматическое лечение, таргетная терапия, реабилитационные процедуры."
   * ^designation[+].language = #en
@@ -1599,12 +1599,12 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "В анамнезе аллергия на наркотические средства. Молекулярно-аллергологическое обследование, консервативное, симптоматическое лечение, таргетная терапия, реабилитационные процедуры."
   * ^designation[+].language = #en
   * ^designation[=].value = "Personal history of allergy to narcotic agents. Molecular allergy testing, conservative and symptomatic treatment, targeted therapy, rehabilitation procedures."
-* #basis-0001-00320 "Anamnezida o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
+* #basis-0001-00320 "Anamnezida og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari"
   * ^designation[0].language = #ru
   * ^designation[=].value = "В анамнезе аллергия на обезболивающие препараты. Консервативное, симптоматическое лечение, реабилитационные процедуры."
   * ^designation[+].language = #en
   * ^designation[=].value = "Personal history of allergy to analgesic agents. Conservative, symptomatic treatment, rehabilitation procedures."
-* #basis-0001-00321 "Anamnezida o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
+* #basis-0001-00321 "Anamnezida og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Анамнез аллергии на обезболивающие препараты. Молекулярно-аллергологическое обследование, консервативное, симптоматическое лечение, таргетная терапия, реабилитационные процедуры."
   * ^designation[+].language = #en

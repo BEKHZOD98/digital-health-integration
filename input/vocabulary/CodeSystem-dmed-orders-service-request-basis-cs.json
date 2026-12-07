@@ -598,7 +598,7 @@
     },
     {
       "code": "43",
-      "display": "Suyaklarda tayanch harakat tizimi faoliyatini buzuvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli o‘riqlar (operativ davo maqsadida)",
+      "display": "Suyaklarda tayanch harakat tizimi faoliyatini buzuvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli og‘riqlar (operativ davo maqsadida)",
       "designation": [
         {
           "language": "ru",
@@ -612,7 +612,7 @@
     },
     {
       "code": "44",
-      "display": "Suyaklarda tayanch harakat tizimi faoliyatini keskin chegaralanishiga sabab bo'luvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli o‘riqlar (operativ davo maqsadida)",
+      "display": "Suyaklarda tayanch harakat tizimi faoliyatini keskin chegaralanishiga sabab bo'luvchi yirik hajmli yoki ko'plab o'simtalar bo'lishi va deformatsiyasi, kuchli og‘riqlar (operativ davo maqsadida)",
       "designation": [
         {
           "language": "ru",
@@ -850,7 +850,7 @@
     },
     {
       "code": "61",
-      "display": "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yalli’lanishlari - konservativ terapiya; operativ davo maqsadida",
+      "display": "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yallig‘lanishlari - konservativ terapiya; operativ davo maqsadida",
       "designation": [
         {
           "language": "ru",
@@ -864,7 +864,7 @@
     },
     {
       "code": "62",
-      "display": "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi, tez-tez qaytalanuvchi, konservativ davo samarasiz bo'lgan bo'g'im xaltasining yalli’lanishlari - operativ davo maqsadida",
+      "display": "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi, tez-tez qaytalanuvchi, konservativ davo samarasiz bo'lgan bo'g'im xaltasining yallig‘lanishlari - operativ davo maqsadida",
       "designation": [
         {
           "language": "ru",
@@ -878,7 +878,7 @@
     },
     {
       "code": "63",
-      "display": "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yalli’lanishlari - konservativ terapiya, operativ davo maqsadida",
+      "display": "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yallig‘lanishlari - konservativ terapiya, operativ davo maqsadida",
       "designation": [
         {
           "language": "ru",
@@ -1046,7 +1046,7 @@
     },
     {
       "code": "75",
-      "display": "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'imdagi kuchli o‘riqlar sababli bo'g'im faoliyatining buzilishi (operativ davo maqsadida)",
+      "display": "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'imdagi kuchli og‘riqlar sababli bo'g'im faoliyatining buzilishi (operativ davo maqsadida)",
       "designation": [
         {
           "language": "ru",
@@ -1060,7 +1060,7 @@
     },
     {
       "code": "76",
-      "display": "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'im yuzalarining yemirilishi, bo'g'imdagi kuchli o‘riqlar sababli bo'g'im faoliyatining keskin buzilishi (operativ davo maqsadida)",
+      "display": "bo'g'imlarning noqulay holatdagi kontrakturalari, bo'g'im yuzalarining yemirilishi, bo'g'imdagi kuchli og‘riqlar sababli bo'g'im faoliyatining keskin buzilishi (operativ davo maqsadida)",
       "designation": [
         {
           "language": "ru",
@@ -1242,7 +1242,7 @@
     },
     {
       "code": "89",
-      "display": "Skolioz, kifozda umurtqaga o'rnatilgan ichki moslamalar sinishi bilan bo‘liq mexanik asoratlar natijasida deformatsiyalar retsidivi (operativ davo maqsadida)",
+      "display": "Skolioz, kifozda umurtqaga o'rnatilgan ichki moslamalar sinishi bilan bog‘liq mexanik asoratlar natijasida deformatsiyalar retsidivi (operativ davo maqsadida)",
       "designation": [
         {
           "language": "ru",
@@ -1690,7 +1690,7 @@
     },
     {
       "code": "121",
-      "display": "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida o‘riqlar, harakat amplitudasining 90° gacha cheklanishi, o‘riqlar vaqtincha bezovta qilishi",
+      "display": "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida og‘riqlar, harakat amplitudasining 90° gacha cheklanishi, og‘riqlar vaqtincha bezovta qilishi",
       "designation": [
         {
           "language": "ru",
@@ -1718,7 +1718,7 @@
     },
     {
       "code": "123",
-      "display": "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida o‘riqlar, xarakat amplitudasining 90° gacha cheklanishi, o‘riqlar vaqtincha bezovta qilishi",
+      "display": "Yelka bo'g'imi kaltsifikatsiyalovchi tendinitlari. Ikki boshlik mushakning uzun boshchasi tendinitlari. Yelka bo'g'imida og‘riqlar, xarakat amplitudasining 90° gacha cheklanishi, og‘riqlar vaqtincha bezovta qilishi",
       "designation": [
         {
           "language": "ru",
@@ -1774,7 +1774,7 @@
     },
     {
       "code": "127",
-      "display": "Suyaklar va bo'g'im to‘aylari xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya",
+      "display": "Suyaklar va bo'g'im tog‘aylari xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya",
       "designation": [
         {
           "language": "ru",
@@ -1788,7 +1788,7 @@
     },
     {
       "code": "128",
-      "display": "Suyaklar va bo'g'im to‘aylari xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti",
+      "display": "Suyaklar va bo'g'im tog‘aylari xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti",
       "designation": [
         {
           "language": "ru",
@@ -1802,7 +1802,7 @@
     },
     {
       "code": "129",
-      "display": "Yo‘ to'qima xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya",
+      "display": "Yog‘ to'qima xavfsiz o'smasini tashxislash. Konservativ va operativ davo. Reabilitatsiya",
       "designation": [
         {
           "language": "ru",
@@ -1816,7 +1816,7 @@
     },
     {
       "code": "130",
-      "display": "Yo‘ to'qima xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti",
+      "display": "Yog‘ to'qima xavfsiz o'smasini davolashda yuqori texnologik, kaminvaziv, rekonstruktiv tiklash jarrohlik amaliyoti",
       "designation": [
         {
           "language": "ru",
@@ -3076,7 +3076,7 @@
     },
     {
       "code": "220",
-      "display": "Xalqum, til sohasidagi va qaytalanuvchi angionevrotik shishlar. Kasallikka to'’ri tashxis qo'yish maqsadida keng ko'lamli tekshirish, etiotrop davolash",
+      "display": "Xalqum, til sohasidagi va qaytalanuvchi angionevrotik shishlar. Kasallikka to‘g‘ri tashxis qo'yish maqsadida keng ko'lamli tekshirish, etiotrop davolash",
       "designation": [
         {
           "language": "ru",
@@ -4420,7 +4420,7 @@
     },
     {
       "code": "316",
-      "display": "Anamnezida mahalliy o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari",
+      "display": "Anamnezida mahalliy og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari",
       "designation": [
         {
           "language": "ru",
@@ -4434,7 +4434,7 @@
     },
     {
       "code": "317",
-      "display": "Anamnezida mahalliy o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari",
+      "display": "Anamnezida mahalliy og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari",
       "designation": [
         {
           "language": "ru",
@@ -4476,7 +4476,7 @@
     },
     {
       "code": "320",
-      "display": "Anamnezida o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari",
+      "display": "Anamnezida og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Konservativ, simptomatik davo, reabilitatsiya muolajalari",
       "designation": [
         {
           "language": "ru",
@@ -4490,7 +4490,7 @@
     },
     {
       "code": "321",
-      "display": "Anamnezida o‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari",
+      "display": "Anamnezida og‘riq qoldiruvchi dori vositalariga nisbatan kuzatilgan allergiya. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, reabilitatsiya muolajalari",
       "designation": [
         {
           "language": "ru",
