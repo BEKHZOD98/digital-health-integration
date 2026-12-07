@@ -7,6 +7,18 @@
   "title": "ServiceRequest basis",
   "description": "ServiceRequest basis codes in Uzbekistan",
   "url": "https://terminology.dhp.uz/fhir/integrations/CodeSystem/orders-service-request-basis-cs",
+  "property": [
+    {
+      "code": "status",
+      "uri": "http://hl7.org/fhir/concept-properties#status",
+      "type": "code"
+    },
+    {
+      "code": "deprecationDate",
+      "uri": "http://hl7.org/fhir/concept-properties#deprecationDate",
+      "type": "dateTime"
+    }
+  ],
   "concept": [
     {
       "code": "basis-0001-00001",
@@ -19614,7 +19626,7 @@
       "designation": [
         {
           "language": "ru",
-          "value": "Опухоль головного мозга при родовой травме"
+          "value": "Отёк головного мозга при родовой травме"
         },
         {
           "language": "en",
@@ -47761,11 +47773,1163 @@
           "value": "Non-insulin-dependent diabetes mellitus (with complications of type 2 diabetes)"
         }
       ]
+    },
+    {
+      "code": "basis-0001-03412",
+      "display": "O‘tkir atopik kon’yunktivit o‘rta og‘ir kechishi. Konservativ, simptomatik davo, reabilitatsiya muolajalari",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Умеренный острый атопический конъюнктивит. Консервативное, симптоматическое лечение, реабилитационные процедуры."
+        },
+        {
+          "language": "en",
+          "value": "Moderate acute atopic conjunctivitis. Conservative, symptomatic treatment, rehabilitation procedures."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03413",
+      "display": "O‘tkir atopik kon’yunktivit og‘ir kechishi. Molekulyar allergologik tekshiruv, konservativ, simptomatik davo, target terapiya, allergen maxsus immunterapiya, reabilitatsiya muolajalari uchun",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Тяжелое течение острого атопического конъюнктивита. Для молекулярно-аллергологического обследования, консервативного, симптоматического лечения, таргетной терапии, аллерген-специфической иммунотерапии, реабилитационных процедур."
+        },
+        {
+          "language": "en",
+          "value": "Severe acute atopic conjunctivitis. For molecular allergy testing, conservative, symptomatic treatment, targeted therapy, allergen-specific immunotherapy, rehabilitation procedures."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03414",
+      "display": "Yengil va o‘rta darajasida xirurgik davo uchun",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Для хирургического лечения легкой и средней степени тяжести."
+        },
+        {
+          "language": "en",
+          "value": "For surgical treatment of mild and moderate disease."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03415",
+      "display": "Aniqlanmagan og‘ir oqsil energetik yetishmovchiligi konservativ davo uchun (birlamchi bo‘g‘inda davolash samarasiz bo‘lganda)",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Неуточненный тяжелый белково-энергетический дефицит для консервативного лечения (когда первичное лечение неэффективно)"
+        },
+        {
+          "language": "en",
+          "value": "Unspecified severe protein-energy malnutrition, for conservative treatment (when primary treatment is ineffective)"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03416",
+      "display": "Aniqlanmagan og‘ir oqsil energetik yetishmovchiligi Kasallikning og‘ir kechishi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Тяжелый белково-энергетический дефицит неуточненный. Тяжелое течение заболевания."
+        },
+        {
+          "language": "en",
+          "value": "Unspecified severe protein-energy malnutrition. Severe course of disease."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03417",
+      "display": "Kasallikning o‘rta og‘ir va og‘ir kechishi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Течение заболевания от умеренного до тяжелого"
+        },
+        {
+          "language": "en",
+          "value": "Moderate to severe course of disease"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03418",
+      "display": "Birlamchi sochsimon hujayrali leykoz, retsidiv hamda terminal va palliativ bosqichlarida",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Первичный волосатоклеточный лейкоз, рецидив, терминальная и паллиативная стадии."
+        },
+        {
+          "language": "en",
+          "value": "Primary hairy cell leukemia, relapse, terminal and palliative stages."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03419",
+      "display": "Birlamchi sochsimon hujayrali leykoz davosi, retsidiv bosqichidagi davosi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Лечение первичного волосатоклеточного лейкоза, лечение рецидивирующей стадии"
+        },
+        {
+          "language": "en",
+          "value": "Treatment of primary hairy cell leukemia, treatment of relapse stage"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03420",
+      "display": "Asoratlanmagan shakllari, yengil kechishi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Несложные формы, непринужденность"
+        },
+        {
+          "language": "en",
+          "value": "Uncomplicated forms"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03421",
+      "display": "Sariqlik, shish, anemik turlari, og‘ir kechishi, bilirubin ensefalopatiya bilan asoratlangan",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Желтуха, отеки, анемический тип, тяжелое течение, осложненное билирубиновой энцефалопатией"
+        },
+        {
+          "language": "en",
+          "value": "Jaundice, edema, anemic type, severe course complicated by bilirubin encephalopathy"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03422",
+      "display": "Og‘ir kechishi, poliorgan yetishmovchiligi bilan, o‘tkazilgan davoning samarasizligi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Тяжелое течение, полиорганная недостаточность, неэффективность лечения."
+        },
+        {
+          "language": "en",
+          "value": "Severe course, multiple organ failure, ineffective treatment."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03423",
+      "display": "Og‘ir darajasi, asoratlangan, o‘tkazilgan davoning samarasizligi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Тяжесть, осложнения, неэффективность лечения"
+        },
+        {
+          "language": "en",
+          "value": "Severity, complications, ineffective treatment"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03424",
+      "display": "Asoratsiz, o‘rta quloq bilan chegaralangan, eshitishni keskin pasayishi kuzatilmagan jarayon konservativ davo va jarrohlik amaliyoti uchun",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Неосложненный процесс, ограниченный средним ухом, без тяжелой потери слуха, требующий консервативного лечения и хирургического вмешательства."
+        },
+        {
+          "language": "en",
+          "value": "Uncomplicated process limited to the middle ear, without severe hearing loss, requiring conservative treatment and surgery."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03425",
+      "display": "Chakka suyagi, ichki quloq va kalla ichiga asoratlangan, eshitishni keskin pasayishi bilan kechuvchi jarayon, yuqori texnologik, rekonstruktiv tiklash jarrohlik amaliyoti uchun",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Для сложных, высокотехнологичных, реконструктивно-восстановительных операций на височной кости, внутреннем ухе и черепе, при тяжелой тугоухости"
+        },
+        {
+          "language": "en",
+          "value": "For complex, high-tech, reconstructive surgery on the temporal bone, inner ear and skull with severe hearing loss"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03426",
+      "display": "O‘rta va ichki quloq mikrooperatsiyasi lozim bo‘lgan holat",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Состояние, требующее микрохирургии среднего и внутреннего уха."
+        },
+        {
+          "language": "en",
+          "value": "Condition requiring microsurgery of the middle and inner ear."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03427",
+      "display": "Asoratsiz, o‘rta quloq bilan chegaralangan, eshitishni keskin pasayishi kuzatilmagan jarayon",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Неосложненный процесс, ограниченный средним ухом, без выраженной тугоухости."
+        },
+        {
+          "language": "en",
+          "value": "Uncomplicated process limited to the middle ear, without marked hearing loss."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03428",
+      "display": "Surunkali jarayon xolesteatoma bilan kechishi, kalla ichi asorati, kalla asosi asoratlarida operativ davo uchun",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Для оперативного лечения хронического процесса с холестеатомой, внутричерепными осложнениями, осложнениями основания черепа"
+        },
+        {
+          "language": "en",
+          "value": "For surgical treatment of chronic process with cholesteatoma, intracranial complications, skull base complications"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03429",
+      "display": "Asoratlanmagan yuqori texnologiya jarrohlik amaliyoti",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Неосложненная высокотехнологичная хирургия"
+        },
+        {
+          "language": "en",
+          "value": "Uncomplicated high-tech surgery"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03430",
+      "display": "Glaukomaga gumonsirash",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Подозрение на глаукому"
+        },
+        {
+          "language": "en",
+          "value": "Glaucoma suspect"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03431",
+      "display": "Birlamchi ochiq burchakli glaukoma",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Первичная открытоугольная глаукома"
+        },
+        {
+          "language": "en",
+          "value": "Primary open-angle glaucoma"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03432",
+      "display": "Birlamchi yopiq burchakli glaukomasi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Первичная закрытоугольная глаукома"
+        },
+        {
+          "language": "en",
+          "value": "Primary angle-closure glaucoma"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03433",
+      "display": "Travma oqibatida kelib chiqqan ikkilamchi glaukoma",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Глаукома вследствие травмы"
+        },
+        {
+          "language": "en",
+          "value": "Glaucoma secondary to eye trauma"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03434",
+      "display": "Ko‘zning yallig‘lanish kasalligi oqibatida kelib chiqqan ikkilamchi glaukoma",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Глаукома, вторичная по отношению к воспалительному заболеванию глаз"
+        },
+        {
+          "language": "en",
+          "value": "Glaucoma secondary to eye inflammation"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03435",
+      "display": "Ko‘zning boshqa ko‘z kasalliklari oqibatida kelib chiqqan ikkilamchi glaukoma",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Вторичная глаукома, вызванная другими заболеваниями глаз"
+        },
+        {
+          "language": "en",
+          "value": "Glaucoma secondary to other eye disorders"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03436",
+      "display": "Dori vositalarini qabul qilish oqibatida kelib chiqqan ikkilamchi glaukoma",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Глаукома вследствие приема лекарств"
+        },
+        {
+          "language": "en",
+          "value": "Glaucoma secondary to drugs"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03437",
+      "display": "Boshqa glaukoma",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Другая глаукома"
+        },
+        {
+          "language": "en",
+          "value": "Other glaucoma"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03438",
+      "display": "Aniqlanmagan glaukoma",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Глаукома неуточненная"
+        },
+        {
+          "language": "en",
+          "value": "Glaucoma, unspecified"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03439",
+      "display": "Tug‘uruq travmasi boshqa uzun suyaklar sinishi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Родовая травма и другие переломы длинных костей."
+        },
+        {
+          "language": "en",
+          "value": "Birth injury, other fractures of long bones."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03440",
+      "display": "Tug‘uruq travmasi o‘mrov suyagi sinishi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Родовая травма, перелом позвоночника."
+        },
+        {
+          "language": "en",
+          "value": "Birth injury, fracture of spine."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03441",
+      "display": "Tug‘uruq davridagi og‘ir asfiksiya",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Тяжелая асфиксия во время родов."
+        },
+        {
+          "language": "en",
+          "value": "Severe birth asphyxia."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03442",
+      "display": "Chaqaloqda boshqa nafas buzilishi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Другие респираторные заболевания у младенцев."
+        },
+        {
+          "language": "en",
+          "value": "Other respiratory conditions of newborn."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03443",
+      "display": "Pseudomonas keltirib chiqargan tug‘ma pnevmoniya",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Врожденная пневмония, вызванная Pseudomonas."
+        },
+        {
+          "language": "en",
+          "value": "Congenital pneumonia due to Pseudomonas."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03444",
+      "display": "Boshqa bakterial agentlar keltirib chiqargan tug‘ma pnevmoniya",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Врожденная пневмония, вызванная другими бактериальными агентами."
+        },
+        {
+          "language": "en",
+          "value": "Congenital pneumonia due to other bacterial agents."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03445",
+      "display": "Aniqlanmagan tug‘ma pnevmoniya",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Врожденная пневмония неуточненная."
+        },
+        {
+          "language": "en",
+          "value": "Congenital pneumonia, unspecified."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03446",
+      "display": "Mekoniy aspiratsiyasi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Аспирация мекония"
+        },
+        {
+          "language": "en",
+          "value": "Meconium aspiration"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03447",
+      "display": "Chaqaloqda birlamchi atelektaz",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Первичный ателектаз у младенца"
+        },
+        {
+          "language": "en",
+          "value": "Primary atelectasis of newborn"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03448",
+      "display": "V guruhi streptokokklari tufayli kelib chiqqan yangi tug‘ilgan chaqaloqlarning sepsisi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Сепсис новорожденных, вызванный стрептококками V группы."
+        },
+        {
+          "language": "en",
+          "value": "Sepsis of newborn due to group B streptococcus."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03449",
+      "display": "Staphylococcus aureus tufayli kelib chiqqan yangi tug‘ilgan chaqaloqlarning sepsisi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Неонатальный сепсис, вызванный Staphylococcus aureus."
+        },
+        {
+          "language": "en",
+          "value": "Neonatal sepsis due to Staphylococcus aureus."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03450",
+      "display": "Boshqa va aniqlanmagan stafilokokklar tufayli kelib chiqqan yangi tug‘ilgan chaqaloqlar sepsisi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Неонатальный сепсис, вызванный другими и неуточненными стафилококками."
+        },
+        {
+          "language": "en",
+          "value": "Neonatal sepsis due to other and unspecified staphylococci."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03451",
+      "display": "Ichak tayoqchalari (Ye.coli) keltirib chiqargan yangi tug‘ilgan chaqaloqlar sepsisi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Неонатальный сепсис, вызванный Escherichia coli (E.coli)."
+        },
+        {
+          "language": "en",
+          "value": "Neonatal sepsis due to Escherichia coli (E. coli)."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03452",
+      "display": "Anaerob mikroorganizmlar keltirib chiqaradigan yangi tug‘ilgan chaqaloqlar sepsisi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Неонатальный сепсис, вызванный анаэробными микроорганизмами."
+        },
+        {
+          "language": "en",
+          "value": "Neonatal sepsis due to anaerobes."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03453",
+      "display": "Yangi tug‘ilgan chaqaloqlarda boshqa bakterial agentlar tufayli kelib chiqqan sepsis",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Неонатальный сепсис, вызванный другими бактериальными агентами"
+        },
+        {
+          "language": "en",
+          "value": "Neonatal sepsis due to other bacterial agents"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03454",
+      "display": "Yangi tug‘ilgan chaqaloqning aniqlanmagan bakterial sepsisi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Недиагностированный бактериальный сепсис новорожденных."
+        },
+        {
+          "language": "en",
+          "value": "Bacterial sepsis of newborn, unspecified."
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03455",
+      "display": "Perinatal davrga xos infeksiya, aniqlashtirilmagan",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Перинатальная инфекция неуточненная"
+        },
+        {
+          "language": "en",
+          "value": "Perinatal infection, unspecified"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03456",
+      "display": "Muddatidan avval tug‘ilgan chaqaloqlar kamqonligi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Анемия недоношенных детей"
+        },
+        {
+          "language": "en",
+          "value": "Anemia of prematurity"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03457",
+      "display": "Infeksiya oqibatida kelib chiqqan neonatal sariqlik",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Неонатальная желтуха вследствие инфекции"
+        },
+        {
+          "language": "en",
+          "value": "Neonatal jaundice due to infection"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03458",
+      "display": "Tug‘uruq davridagi asfiksiya noaniq etiologiyasi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Асфиксия при рождении неясной этиологии"
+        },
+        {
+          "language": "en",
+          "value": "Birth asphyxia of unclear etiology"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "code": "basis-0001-03459",
+      "display": "Tug‘uruq travmasidagi miya shishi",
+      "designation": [
+        {
+          "language": "ru",
+          "value": "Отёк головного мозга при родовой травме"
+        },
+        {
+          "language": "en",
+          "value": "Cerebral edema due to birth injury"
+        }
+      ],
+      "property": [
+        {
+          "code": "status",
+          "valueCode": "deprecated"
+        },
+        {
+          "code": "deprecationDate",
+          "valueDateTime": "2026-12-07"
+        }
+      ]
     }
   ],
   "caseSensitive": true,
   "hierarchyMeaning": "is-a",
   "language": "uz",
   "experimental": true,
-  "count": 3411
+  "count": 3459
 }
