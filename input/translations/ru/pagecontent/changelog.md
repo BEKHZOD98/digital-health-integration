@@ -1,3 +1,11 @@
+### В разработке
+
+#### Изменено
+
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html): добавлен код направления плазмы на фракционирование.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): добавлен [пример направления на фракционирование](ServiceRequest-example-blood-plasma-fractionation-order.html) с единицей свежезамороженной плазмы и предприятием по фракционированию в качестве исполнителя.
+
 ### Версия 0.14.0
 
 #### Добавлено

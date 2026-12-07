@@ -1,3 +1,11 @@
+### In development
+
+#### Changed
+
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html) adds a code for referral of plasma for fractionation.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html) adds a [plasma fractionation example](ServiceRequest-example-blood-plasma-fractionation-order.html) with a fresh frozen plasma unit and the fractionation plant as performer.
+
 ### Version 0.14.0
 
 #### Added

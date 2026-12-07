@@ -1,7 +1,7 @@
 CodeSystem: BloodComponentProcessingCS
 Id: blood-component-processing-cs
 Title: "Blood Service Operations"
-Description: "Local codes representing blood service operations, including blood component processing and blood product quality control, where suitable standard terminology codes are unavailable."
+Description: "Local codes representing blood service operations, including blood component processing, blood product quality control and referral of plasma for fractionation, where suitable standard terminology codes are unavailable."
 * insert OriginalCodeSystemDraft(blood-component-processing-cs)
 
 * #bcproc-0001-00002 "Nurlantirish"
@@ -20,4 +20,4 @@ Description: "Local codes representing blood service operations, including blood
   * ^designation[0].language = #ru
   * ^designation[=].value = "Направление на фракционирование"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Referral for fractionation"
+  * ^designation[=].value = "Plasma fractionation"

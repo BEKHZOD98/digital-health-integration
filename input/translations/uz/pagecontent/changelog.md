@@ -1,3 +1,11 @@
+### Ishlab chiqilmoqda
+
+#### O'zgartirildi
+
+[Blood Service Operations](CodeSystem-blood-component-processing-cs.html): plazmani fraksiyalashga yo'naltirish kodi qo'shildi.
+
+[Blood ServiceRequest](StructureDefinition-blood-servicerequest.html): yangi muzlatilgan plazma birligi va ijrochi sifatida fraksiyalash korxonasi ko'rsatilgan [fraksiyalashga yo'naltirish misoli](ServiceRequest-example-blood-plasma-fractionation-order.html) qo'shildi.
+
 ### Versiya 0.14.0
 
 #### Qo'shildi
