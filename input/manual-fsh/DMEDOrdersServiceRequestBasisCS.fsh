@@ -38,7 +38,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Органическая эректильная дисфункция (терапия третьей линии — при использовании пенильного протеза)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Organic erectile dysfunction (third-line therapy — penile prosthesis implantation)"
+  * ^designation[=].value = "Organic erectile dysfunction (third-line therapy - penile prosthesis implantation)"
 * #8 "II va III darajali varikotseleda jarrohlik yo'li bilan davolanish uchun"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Для хирургического лечения варикоцеле II и III степени"
@@ -253,12 +253,12 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Коксартроз III-IV степени, умеренная функциональная недостаточность сустава (контрактуры) - для хирургического лечения) Диспластический коксартроз - для хирургического лечения"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Grade III–IV coxarthrosis, moderate functional joint insufficiency (contractures) — for surgical treatment. Dysplastic coxarthrosis — for surgical treatment"
+  * ^designation[=].value = "Grade III–IV coxarthrosis, moderate functional joint insufficiency (contractures) - for surgical treatment. Dysplastic coxarthrosis - for surgical treatment"
 * #51 "IV darajali koksartrozlar, bo'g'imning Og'ir darajadagi funktsional yetishmovchiligi (kontrakturalar, ankilozlar neartrozlar, son suyagi boshchasining yemirilishi) - operativ davo maqsadida) Displastik koksartrozlar (neartrozlar, son suyagi boshchasining yemirilishi) - operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Коксартроз IV степени, выраженная функциональная недостаточность сустава (контрактуры, анкилоз, неартроз, эрозия головки бедренной кости) - для целей хирургического лечения) Диспластический коксартроз (неартроз, эрозия головки бедренной кости) - для целей хирургического лечения"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Grade IV coxarthrosis, marked functional joint insufficiency (contractures, ankylosis, nearthrosis, erosion of the femoral head) — for surgical treatment. Dysplastic coxarthrosis (nearthrosis, erosion of the femoral head) — for surgical treatment"
+  * ^designation[=].value = "Grade IV coxarthrosis, marked functional joint insufficiency (contractures, ankylosis, nearthrosis, erosion of the femoral head) - for surgical treatment. Dysplastic coxarthrosis (nearthrosis, erosion of the femoral head) - for surgical treatment"
 * #52 "bo'g'imlar total endoprotezlash amaliyotidan so'nggi endoprotez komponentlaridan birining nostabilligi (konservativ terapiya, operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Нестабильность одного из последних эндопротезных компонентов эндопротеза сустава (консервативное лечение, оперативное вмешательство)"
@@ -273,17 +273,17 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гонартроз III-IV степени, умеренная функциональная недостаточность сустава и умеренные деформации (варус, вальгус) - (консервативное лечение, с целью хирургического вмешательства)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Grade III–IV gonarthrosis, moderate functional joint insufficiency and moderate deformities (varus, valgus) — (conservative treatment, for surgical intervention)"
+  * ^designation[=].value = "Grade III–IV gonarthrosis, moderate functional joint insufficiency and moderate deformities (varus, valgus) - (conservative treatment, for surgical intervention)"
 * #55 "III-IV darajali gonartrozlar, bo'g'imning Og'ir darajadagi funktsional yetishmovchiligi (yozuvchi va bukuvchi kontrakturalar) va yuqori darajadagi deformatsiyalar (varus, valgus va bo'g'im yuzalari nuqsoni), medial kompartment xondronekrozi - (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гонартроз III-IV степени, выраженная функциональная недостаточность сустава (контрактуры в положении лежа и сгибания) и деформации высокой степени (варусная, вальгусная деформация и дефекты суставной поверхности), хондронекроз медиального отдела — (для хирургического лечения)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Grade III–IV gonarthrosis, marked functional joint insufficiency (extension and flexion contractures) and high-grade deformities (varus, valgus deformity and articular surface defects), chondronecrosis of the medial compartment — (for surgical treatment)"
+  * ^designation[=].value = "Grade III–IV gonarthrosis, marked functional joint insufficiency (extension and flexion contractures) and high-grade deformities (varus, valgus deformity and articular surface defects), chondronecrosis of the medial compartment - (for surgical treatment)"
 * #56 "III-IV darajali gonartrozlar, bo'g'imning o'rta darajadagi funktsional yetishmovchiligi va o'rta darajadagi deformatsiyalar (varus, valgus) - (konservativ terapiya; operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гонартроз III-IV степени, умеренная функциональная недостаточность сустава и умеренные деформации (варус, вальгус) - (консервативное лечение; с целью хирургического лечения)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Grade III–IV gonarthrosis, moderate functional joint insufficiency and moderate deformities (varus, valgus) — (conservative treatment; for surgical treatment)"
+  * ^designation[=].value = "Grade III–IV gonarthrosis, moderate functional joint insufficiency and moderate deformities (varus, valgus) - (conservative treatment; for surgical treatment)"
 * #57 "Tizza bo'g'imi ichi shikastlanishlarini tashxislash, konservativ va operativ davo. Reabilitatsiya"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Диагностика, консервативное и оперативное лечение внутренних повреждений коленного сустава. Реабилитация."
@@ -298,7 +298,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Миграция имплантата — для целей физиотерапевтических процедур."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Implant migration — for physiotherapy procedures."
+  * ^designation[=].value = "Implant migration - for physiotherapy procedures."
 * #60 "Implantning ko'chishi, organizmning implantga nisbatan reaktivligi natijasida tizza bo'g'imi nostabilligiing retsidivi (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Рецидив нестабильности коленного сустава вследствие миграции имплантата, реактивности организма на имплантат (с целью оперативного лечения)."
@@ -308,12 +308,12 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Воспаление суставной капсулы, вызывающее ограничение функции сустава как осложнение определенных заболеваний или травм коленного и других суставов, – консервативное лечение; с целью хирургического лечения."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Inflammation of the joint capsule causing limited joint function as a complication of specific diseases or injuries of the knee and other joints — conservative treatment; for surgical treatment."
+  * ^designation[=].value = "Inflammation of the joint capsule causing limited joint function as a complication of specific diseases or injuries of the knee and other joints - conservative treatment; for surgical treatment."
 * #62 "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi, tez-tez qaytalanuvchi, konservativ davo samarasiz bo'lgan bo'g'im xaltasining yallig‘lanishlari - operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Воспаление суставной капсулы, являющееся осложнением специфических заболеваний или травм коленного и других суставов, приводит к ограничению функции сустава, часто рецидивирует, а консервативное лечение неэффективно – в этом случае требуется хирургическое вмешательство."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Inflammation of the joint capsule as a complication of specific diseases or injuries of the knee and other joints, leading to limited joint function, frequently recurring and refractory to conservative treatment — surgical intervention is required."
+  * ^designation[=].value = "Inflammation of the joint capsule as a complication of specific diseases or injuries of the knee and other joints, leading to limited joint function, frequently recurring and refractory to conservative treatment - surgical intervention is required."
 * #63 "Tizza va boshqa bo'g'imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo'g'im faoliyatining cheklanishiga sabab bo'luvchi bo'g'im xaltasining yallig‘lanishlari - konservativ terapiya, operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Воспаление суставной капсулы, вызывающее ограничение функции сустава как осложнение определенных заболеваний или травм коленного и других суставов, требует консервативного лечения и хирургического вмешательства."
@@ -323,12 +323,12 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Обычный вывих головки плечевой кости (с повреждением вращательной манжеты плеча) — для хирургического лечения."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Habitual dislocation of the humeral head (with rotator cuff injury) — for surgical treatment."
+  * ^designation[=].value = "Habitual dislocation of the humeral head (with rotator cuff injury) - for surgical treatment."
 * #65 "Yelka suyagi boshchasining odatiy chiqishi (glenoid nuqsoni bilan; Bankart jarohati; aylantiruvchi manjetaning massiv jarohati bilan) - operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Обычный вывих головки плечевой кости (с дефектом суставной впадины; повреждением Банкарта; с массивным повреждением вращательной манжеты плеча) — для хирургического лечения."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Habitual dislocation of the humeral head (with glenoid defect; Bankart lesion; massive rotator cuff injury) — for surgical treatment."
+  * ^designation[=].value = "Habitual dislocation of the humeral head (with glenoid defect; Bankart lesion; massive rotator cuff injury) - for surgical treatment."
 * #66 "Suyaklar siniqlarining noto'g'ri bitishi (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неправильное сращение переломов костей (для целей оперативного лечения)"
@@ -1653,12 +1653,12 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этап I — Радикальное хирургическое лечение (лапароскопическая резекция почки или лапаротомическая резекция почки, лапароскопическая радикальная нефрэктомия, нефроадренная резекция с расширенной лимфаденэктомией или лапаротомическая радикальная нефрэктомия, нефроадренная резекция с расширенной лимфаденэктомией) + (одновременные операции по показаниям). В случаях рецидива или метастазирования после операции (хирургическое вмешательство + таргетная терапия или таргетная терапия). Этап II — Радикальное хирургическое лечение (лапароскопическая резекция почки или лапаротомическая резекция почки по показаниям. Лапароскопическая радикальная нефрэктомия, нефроадренная резекция с расширенной лимфаденэктомией или лапаротомическая радикальная нефрэктомия, нефроадренная резекция с расширенной лимфаденэктомией) + (одновременные операции по показаниям). В случаях рецидива или метастазирования после операции (хирургическое вмешательство + таргетная терапия или таргетная терапия)."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stage I — radical surgical treatment (laparoscopic or open partial nephrectomy, laparoscopic radical nephrectomy or nephroadrenalectomy with extended lymphadenectomy, or open radical nephrectomy or nephroadrenalectomy with extended lymphadenectomy) + (simultaneous operations as indicated). In case of recurrence or metastasis after surgery (surgery + targeted therapy, or targeted therapy). Stage II — radical surgical treatment (laparoscopic or open partial nephrectomy as indicated; laparoscopic radical nephrectomy or nephroadrenalectomy with extended lymphadenectomy, or open radical nephrectomy or nephroadrenalectomy with extended lymphadenectomy) + (simultaneous operations as indicated). In case of recurrence or metastasis after surgery (surgery + targeted therapy, or targeted therapy)."
+  * ^designation[=].value = "Stage I - radical surgical treatment (laparoscopic or open partial nephrectomy, laparoscopic radical nephrectomy or nephroadrenalectomy with extended lymphadenectomy, or open radical nephrectomy or nephroadrenalectomy with extended lymphadenectomy) + (simultaneous operations as indicated). In case of recurrence or metastasis after surgery (surgery + targeted therapy, or targeted therapy). Stage II - radical surgical treatment (laparoscopic or open partial nephrectomy as indicated; laparoscopic radical nephrectomy or nephroadrenalectomy with extended lymphadenectomy, or open radical nephrectomy or nephroadrenalectomy with extended lymphadenectomy) + (simultaneous operations as indicated). In case of recurrence or metastasis after surgery (surgery + targeted therapy, or targeted therapy)."
 * #331 "III bosqichida - radikal operativ davo o'tkazish (laparoskopik radikal nefrektomiya, nefradrenalektomiya va kengaytirilgan limfadissektsiya, qorin parda orti limfadenektomiyasi, buyrak venasi, pastki kovak venasi trombektomiya (ko'rsatma asosida kombinirlangan, simultant operatsiyalar) yoki laparotomiya radikal nefrektomiya, nefradrenalektomiya kengaytirilgan limfadissektsiya, qorin parda orti limfadenektomiya, buyrak vena va pastki kovak venadan trombektomiya (ko'rsatma asosida kombinirlangan,simultant operatsiyalar). Amaliyotdan so'ng retsidiv yoki metastaz bo'lgan holatlarda (jarrohlik amaliyoti + target terapiya yoki target terapiya). IV darajasi - laparoskopik nefrektomiya, laparotomiya nefrektomiya. Jarrohlik amaliyotidan keyingi target terapiya"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этап III — радикальное хирургическое лечение (лапароскопическая радикальная нефрэктомия, нефроадренная энтерэктомия и расширенная лимфаденэктомия, ретроперитонеальная лимфаденэктомия, тромбэктомия почечной вены и нижней полой вены (комбинированные, одновременные операции, по показаниям) или лапаротомия с радикальной нефрэктомией, нефроадренной энтерэктомией, расширенной лимфаденэктомией, ретроперитонеальной лимфаденэктомией, тромбэктомией почечной вены и нижней полой вены (комбинированные, одновременные операции, по показаниям)). В случаях рецидива или метастазирования после операции (хирургическое вмешательство + таргетная терапия или таргетная терапия). Этап IV — лапароскопическая нефрэктомия, лапаротомия с нефрэктомией. Таргетная терапия после операции."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stage III — radical surgical treatment (laparoscopic radical nephrectomy, nephroadrenalectomy with extended lymphadenectomy, retroperitoneal lymphadenectomy, thrombectomy of the renal vein and inferior vena cava (combined, simultaneous operations as indicated), or open radical nephrectomy, nephroadrenalectomy, extended lymphadenectomy, retroperitoneal lymphadenectomy, thrombectomy of the renal vein and inferior vena cava (combined, simultaneous operations as indicated)). In case of recurrence or metastasis after surgery (surgery + targeted therapy, or targeted therapy). Stage IV — laparoscopic nephrectomy, open nephrectomy. Targeted therapy after surgery."
+  * ^designation[=].value = "Stage III - radical surgical treatment (laparoscopic radical nephrectomy, nephroadrenalectomy with extended lymphadenectomy, retroperitoneal lymphadenectomy, thrombectomy of the renal vein and inferior vena cava (combined, simultaneous operations as indicated), or open radical nephrectomy, nephroadrenalectomy, extended lymphadenectomy, retroperitoneal lymphadenectomy, thrombectomy of the renal vein and inferior vena cava (combined, simultaneous operations as indicated)). In case of recurrence or metastasis after surgery (surgery + targeted therapy, or targeted therapy). Stage IV - laparoscopic nephrectomy, open nephrectomy. Targeted therapy after surgery."
 * #332 "Prostata saratoni I, II, III bosqichi (metastaz bo'lmaganda)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Рак предстательной железы I, II, III стадии (без метастазов)"
@@ -1678,12 +1678,12 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этап III — радикальная простатэктомия, цистопростатэктомия. Эндоскопическое создание искусственного мочевого тракта (нефростомия, цистостомия, стентирование мочеточника). Гормональная терапия, при отсутствии гормональной чувствительности — полихимиотерапия, лучевая терапия. Этап IV — гормональная терапия, при отсутствии гормональной чувствительности — полихимиотерапия, лучевая терапия. Эндоскопическое создание искусственного мочевого тракта (нефростомия, цистостомия, стентирование мочеточника)."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stage III — radical prostatectomy, cystoprostatectomy. Endoscopic urinary diversion (nephrostomy, cystostomy, ureteral stenting). Hormone therapy; if hormone-insensitive — polychemotherapy, radiotherapy. Stage IV — hormone therapy; if hormone-insensitive — polychemotherapy, radiotherapy. Endoscopic urinary diversion (nephrostomy, cystostomy, ureteral stenting)."
+  * ^designation[=].value = "Stage III - radical prostatectomy, cystoprostatectomy. Endoscopic urinary diversion (nephrostomy, cystostomy, ureteral stenting). Hormone therapy; if hormone-insensitive - polychemotherapy, radiotherapy. Stage IV - hormone therapy; if hormone-insensitive - polychemotherapy, radiotherapy. Endoscopic urinary diversion (nephrostomy, cystostomy, ureteral stenting)."
 * #336 "Xavfli o'smaning I bosqichida to'liq yoki qisman zakar amputatsiyasi (ko'rsatma asosida PK tsistostomiya). Kimyo-nur terapiya. O'smaning II, III va IV bosqichida ko'rsatma asosida perkutansistostomiya, nefrostomiya, zakar amputatsiyasi kimyo-nur terapiya"
   * ^designation[0].language = #ru
   * ^designation[=].value = "При I стадии злокачественных опухолей – полная или частичная ампутация полового члена (чрескожная цистостомия по показаниям). Химиолучевая терапия. При II, III и IV стадиях опухолей – чрескожная цистостомия, нефростомия, ампутация полового члена, химиолучевая терапия по показаниям."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stage I malignant tumors — total or partial penectomy (percutaneous cystostomy as indicated). Chemoradiotherapy. Stage II, III and IV tumors — percutaneous cystostomy, nephrostomy, penectomy, chemoradiotherapy as indicated."
+  * ^designation[=].value = "Stage I malignant tumors - total or partial penectomy (percutaneous cystostomy as indicated). Chemoradiotherapy. Stage II, III and IV tumors - percutaneous cystostomy, nephrostomy, penectomy, chemoradiotherapy as indicated."
 * #337 "Buyrak jomi va siydik nayi saratoni I, II, III bosqichida (metastaz bo'lmaganda)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Рак почек и мочеточников I, II, III стадии (без метастазов)"
@@ -1693,12 +1693,12 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этап I — лапароскопическая нефроуретерэктомия, резекция мочевого пузыря. Лапаротомическая нефроуретерэктомия, резекция мочевого пузыря. В случаях рецидива или метастазирования после операции (хирургического вмешательства или химиолучевой терапии) этап II — лапароскопическая нефроуретерэктомия, резекция мочевого пузыря. Лапаротомическая нефроуретерэктомия, резекция мочевого пузыря. Эндоскопическое создание искусственных мочевыводящих путей (нефростомия, цистостомия, стентирование мочеточника), химиолучевая терапия по показаниям."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stage I — laparoscopic nephroureterectomy, bladder resection. Open nephroureterectomy, bladder resection. In case of recurrence or metastasis after surgery (surgery or chemoradiotherapy). Stage II — laparoscopic nephroureterectomy, bladder resection. Open nephroureterectomy, bladder resection. Endoscopic urinary diversion (nephrostomy, cystostomy, ureteral stenting), chemoradiotherapy as indicated."
+  * ^designation[=].value = "Stage I - laparoscopic nephroureterectomy, bladder resection. Open nephroureterectomy, bladder resection. In case of recurrence or metastasis after surgery (surgery or chemoradiotherapy). Stage II - laparoscopic nephroureterectomy, bladder resection. Open nephroureterectomy, bladder resection. Endoscopic urinary diversion (nephrostomy, cystostomy, ureteral stenting), chemoradiotherapy as indicated."
 * #339 "III bosqichida – laparoskopik, laparotomiya nefrureterektomiya, qovuq rezektsiyasi. Ko'rsatma asosida nefrureterektomiya, tsistektomiya. Endoskopik sun’iy peshob yo'lini hosil qilish (PK nefrostomiya, tsistostomiya, siydik nayini stentlash). Ko'rsatma asosida kimyo-nur terapiya (ko'rsatma asosida kombinirlangan, simultant operatsiyalar). IV bosqichida – laparotomiya, laparoskopik nefrureterektomiya, qovuq rezektsiyasi, tsistektomiya. Endoskopik sun’iy peshob yo'lini hosil qilish (PK nefrostomiya, tsistostomiya, siydik nayini stentlash) ko'rsatma asosida kimyo-nur terapiya"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Этап III – лапароскопическая лапаротомическая нефроуретерэктомия, резекция мочевого пузыря. Нефроуретерэктомия, цистэктомия по показаниям. Эндоскопическое создание искусственных мочевыводящих путей (нефростомия, цистостомия, стентирование мочеточника). Химиолучевая терапия по показаниям (комбинированные, одновременные операции по показаниям). Этап IV – лапаротомия, лапароскопическая нефроуретерэктомия, резекция мочевого пузыря, цистэктомия. Эндоскопическое создание искусственных мочевыводящих путей (нефростомия, цистостомия, стентирование мочеточника) по показаниям, химиолучевая терапия."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stage III — laparoscopic or open nephroureterectomy, bladder resection. Nephroureterectomy, cystectomy as indicated. Endoscopic urinary diversion (nephrostomy, cystostomy, ureteral stenting). Chemoradiotherapy as indicated (combined, simultaneous operations as indicated). Stage IV — open or laparoscopic nephroureterectomy, bladder resection, cystectomy. Endoscopic urinary diversion (nephrostomy, cystostomy, ureteral stenting) as indicated, chemoradiotherapy."
+  * ^designation[=].value = "Stage III - laparoscopic or open nephroureterectomy, bladder resection. Nephroureterectomy, cystectomy as indicated. Endoscopic urinary diversion (nephrostomy, cystostomy, ureteral stenting). Chemoradiotherapy as indicated (combined, simultaneous operations as indicated). Stage IV - open or laparoscopic nephroureterectomy, bladder resection, cystectomy. Endoscopic urinary diversion (nephrostomy, cystostomy, ureteral stenting) as indicated, chemoradiotherapy."
 * #340 "I bosqichda. Orxofunikulektomiya, gistologik xulosasi asosida kimyo-nur terapiya. Gistologik xulosasi asosida Shevassyu operatsiyasi. II va III bosqichida. Orxofunikulektomiya, gistologik xulosasi asosida kimyo-nur terapiya. Endoskopik sun’iy peshob yo'lini hosil qilish (perkutan nefrostomiya, siydik nayini stentlash). Qorin parda orti metastatik limfa tugunlarning rezektabl holatlarida radikal jarrohlik amaliyoti (ko'rsatma asosida kombinirlangan, simultant operatsiya) kimyo-nur terapiya"
   * ^designation[0].language = #ru
   * ^designation[=].value = "На I стадии: орхофуникулэктомия, химиолучевая терапия на основании гистологических данных. Операция Шевассо на основании гистологических данных. На II и III стадиях: орхофуникулэктомия, химиолучевая терапия на основании гистологических данных. Эндоскопическое создание искусственного мочевого тракта (чрескожная нефростомия, стентирование мочеточника). Радикальное хирургическое вмешательство в случаях резектабельных метастатических ретроперитонеальных лимфатических узлов (комбинированное, одновременное хирургическое вмешательство по показаниям), химиолучевая терапия."
@@ -1773,7 +1773,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "При стадии IVb — паллиативная химиолучевая (таргетная) терапия или паллиативное хирургическое лечение"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stage IVb — palliative chemoradiotherapy (targeted) or palliative surgical treatment"
+  * ^designation[=].value = "Stage IVb - palliative chemoradiotherapy (targeted) or palliative surgical treatment"
 * #355 "I, II, III va IV bosqichlar kimyo-nur terapiyasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Химиолучевая терапия при стадиях I, II, III и IV"
@@ -1848,7 +1848,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "На стадиях I, II и III применяется радикальное хирургическое лечение, на стадии IV – комбинированное хирургическое вмешательство (при множественных первичных опухолях, при распространении опухоли на соседние органы, удалении синхронных и метахронных метастазов), таргетная терапия и иммунотерапия."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Radical surgical treatment for stages I, II and III; for stage IV — combined surgery (for multiple primary tumors, tumor spread to adjacent organs, removal of synchronous and metachronous metastases), targeted therapy and immunotherapy."
+  * ^designation[=].value = "Radical surgical treatment for stages I, II and III; for stage IV - combined surgery (for multiple primary tumors, tumor spread to adjacent organs, removal of synchronous and metachronous metastases), targeted therapy and immunotherapy."
 * #370 "III bosqich noad’yuvant va ad’yuvant kimyoterapiyasi, IV bosqich kimyoterapiya va palliativ jarrohlik davosi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неадъювантная и адъювантная химиотерапия III стадии, химиотерапия IV стадии и паллиативное хирургическое лечение."
@@ -1858,12 +1858,12 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "На III стадии применяется неадъювантная химиотерапия. На I, II и III стадиях используется радикальное хирургическое вмешательство, на IV стадии — комбинированная хирургия (при множественных первичных опухолях, при распространении опухоли на соседние органы, удалении синхронных и метахронных метастазов), таргетная и иммунотерапия."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Neoadjuvant chemotherapy for stage III. Radical surgery for stages I, II and III; for stage IV — combined surgery (for multiple primary tumors, tumor spread to adjacent organs, removal of synchronous and metachronous metastases), targeted therapy and immunotherapy."
+  * ^designation[=].value = "Neoadjuvant chemotherapy for stage III. Radical surgery for stages I, II and III; for stage IV - combined surgery (for multiple primary tumors, tumor spread to adjacent organs, removal of synchronous and metachronous metastases), targeted therapy and immunotherapy."
 * #372 "III bosqichlarda noad’yuvant kimyoterapiya. I, II va III bosqichlar radikal jarrohlik davosi, IV bosqichlarda kombinirlangan operatsiya (birlamchi ko‘p o‘smalar, o‘smani qo‘shni a’zolarga o‘sib o‘tganda, sinxron va metexron metastaz ektomiya), target va immunoterapiyasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "На III стадии применяется неадъювантная химиотерапия. На I, II и III стадиях используется радикальное хирургическое вмешательство, на IV стадии — комбинированная хирургия (при множественных первичных опухолях, при распространении опухоли на соседние органы, удалении синхронных и метахронных метастазов), таргетная и иммунотерапия."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Neoadjuvant chemotherapy for stage III. Radical surgery for stages I, II and III; for stage IV — combined surgery (for multiple primary tumors, tumor spread to adjacent organs, removal of synchronous and metachronous metastases), targeted therapy and immunotherapy."
+  * ^designation[=].value = "Neoadjuvant chemotherapy for stage III. Radical surgery for stages I, II and III; for stage IV - combined surgery (for multiple primary tumors, tumor spread to adjacent organs, removal of synchronous and metachronous metastases), targeted therapy and immunotherapy."
 * #373 "III bosqichda noad’yuvant kimyo- va nur terapiyasi, I, II va III bosqichlar radikal jarrohlik davosi, IV bosqichlarda kombinirlangan operatsiya (birlamchi ko‘p o‘smalar, o‘smani qo‘shni a’zolarga o‘sib o‘tganda, sinxron va metexron metastaz ektomiya), target va immunoterapiyasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неадъювантная химио- и лучевая терапия при III стадии, радикальное хирургическое лечение при I, II и III стадиях, комбинированное хирургическое лечение при IV стадии (первичные множественные опухоли, при распространении опухоли на соседние органы, удаление синхронных и хронических метастазов), таргетная и иммунотерапия."
@@ -3538,7 +3538,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Хирургическое вмешательство с использованием аппарата искусственного кровообращения или на функционирующем сердце при наличии сопутствующих заболеваний (транскатетерная имплантация аортального клапана — TAVI)."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Surgery with cardiopulmonary bypass or on the beating heart in patients with comorbidities (transcatheter aortic valve implantation — TAVI)."
+  * ^designation[=].value = "Surgery with cardiopulmonary bypass or on the beating heart in patients with comorbidities (transcatheter aortic valve implantation - TAVI)."
 * #708 "Sun'iy qon aylantirish uskunasi yordamida jarrohlik amaliyotini o'tkazish"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Проведение хирургических операций с использованием оборудования для искусственного кровообращения."
@@ -3553,7 +3553,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Хирургическое вмешательство с использованием устройства искусственного кровообращения при наличии сопутствующих заболеваний (транскатетерная имплантация аортального клапана - TAVI)."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Surgery with cardiopulmonary bypass in patients with comorbidities (transcatheter aortic valve implantation — TAVI)."
+  * ^designation[=].value = "Surgery with cardiopulmonary bypass in patients with comorbidities (transcatheter aortic valve implantation - TAVI)."
 * #711 "Konservativ va jarrohlik amaliyotini o'tkazish"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Проведение консервативных и хирургических процедур."
@@ -3888,7 +3888,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "При подозрении на основное заболевание назначается курс лечения основного заболевания (хелатор), заключительное лечение – спленэктомия."
   * ^designation[+].language = #en
-  * ^designation[=].value = "When the primary disease is suspected: course of treatment for the underlying disease (chelator); definitive treatment — splenectomy."
+  * ^designation[=].value = "When the primary disease is suspected: course of treatment for the underlying disease (chelator); definitive treatment - splenectomy."
 * #778 "Birlamchi gemolitik kamkonligi, asosiy kasalligi va gemolitik kriz bo'yicha davo kurslarini o'tkazish. splenektomiya uchun"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Проведение курсов лечения первичной гемолитической недостаточности, основного заболевания и гемолитического криза, а также спленэктомии."
@@ -4083,7 +4083,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Реактивный артрит, инфекции носовых пазух – энтерологическая этиология"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Reactive arthritis, paranasal sinus infections — enterological etiology"
+  * ^designation[=].value = "Reactive arthritis, paranasal sinus infections - enterological etiology"
 * #817 "COVID 19 infektsiyasidan keyingi bolalardagi multisistemali yallig'lanish kasalligi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Мультисистемное воспалительное заболевание у детей после заражения COVID-19"
@@ -4658,7 +4658,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Обструктивная гидроцефалия — для хирургического лечения"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Obstructive hydrocephalus — for surgical treatment"
+  * ^designation[=].value = "Obstructive hydrocephalus - for surgical treatment"
 * #932 "Kasallik barcha turlarida ventrikuloperitoneal shuntlash amaliyoti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Вентрикулоперитонеальное шунтирование при всех видах заболевания"
@@ -5828,7 +5828,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "При острых обострениях – консервативное лечение."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Acute exacerbations — conservative treatment."
+  * ^designation[=].value = "Acute exacerbations - conservative treatment."
 * #1166 "Eshituv (Evstaxiy) nayi yallig'lanishi, eshituv (Evstaxiy) nayining berkilib qolishi, eshituv (Evstaxiy) nayi kengayishi, timpanoskleroz, surunkali yiringli tubotimpanal o'rta otit, surunkali yiringli epitimpano-antral urta otit, urta quloq xolesteatomasi, eshituv suyakchalarini shikastlanishi va siljishi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Воспаление слуховой (евстахиевой) трубы, обструкция слуховой (евстахиевой) трубы, расширение слуховой (евстахиевой) трубы, тимпаносклероз, хронический гнойный туботимпанальный средний отит, хронический гнойный эпитимпаноантральный средний отит, холестеатома среднего уха, повреждение и смещение слуховых косточек."
@@ -7228,7 +7228,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сужение сонных и позвоночных артерий более чем на 50% и их окклюзия; сужение сонных и позвоночных артерий различной степени, сопровождающееся комбинированным атеросклеротическим поражением коронарных артерий, терминальной части брюшной аорты, почечных и артерий конечностей (при отсутствии признаков гангрены конечностей). Для высокотехнологичной диагностики – открытая и закрытая реконструктивная хирургия сосудов."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Carotid and vertebral artery stenosis over 50% and occlusion; varying degrees of carotid and vertebral artery stenosis with combined atherosclerotic lesions of the coronary arteries, terminal abdominal aorta, renal and limb arteries (without signs of limb gangrene). High-tech diagnosis — open and endovascular reconstructive vascular surgery."
+  * ^designation[=].value = "Carotid and vertebral artery stenosis over 50% and occlusion; varying degrees of carotid and vertebral artery stenosis with combined atherosclerotic lesions of the coronary arteries, terminal abdominal aorta, renal and limb arteries (without signs of limb gangrene). High-tech diagnosis - open and endovascular reconstructive vascular surgery."
 * #1446 "Uyqu va umurtqa arteriyalarida 50% gacha bo'lgan torayish. Tashxislash, simptomatik va umumiy quvvatlantiruvchi konservativ davo, reabilitatsiya muolajalari uchun."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сужение сонных и позвоночных артерий до 50%. Для диагностики, симптоматического и общего укрепления организма консервативное лечение, реабилитационные процедуры."
@@ -7238,7 +7238,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Сужение сонных и позвоночных артерий более чем на 50% и их окклюзия, сужение сонных и позвоночных артерий различной степени, сопровождающееся комбинированным атеросклеротическим поражением коронарных артерий, терминальной части брюшной аорты, почечных и артерий конечностей (при отсутствии признаков гангрены конечностей). Для высокотехнологичной диагностики – открытая и закрытая реконструктивная хирургия сосудов."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Carotid and vertebral artery stenosis over 50% and occlusion, varying degrees of carotid and vertebral artery stenosis with combined atherosclerotic lesions of the coronary arteries, terminal abdominal aorta, renal and limb arteries (without signs of limb gangrene). High-tech diagnosis — open and endovascular reconstructive vascular surgery."
+  * ^designation[=].value = "Carotid and vertebral artery stenosis over 50% and occlusion, varying degrees of carotid and vertebral artery stenosis with combined atherosclerotic lesions of the coronary arteries, terminal abdominal aorta, renal and limb arteries (without signs of limb gangrene). High-tech diagnosis - open and endovascular reconstructive vascular surgery."
 * #1448 "Kasallik bosqichidan qat'iy nazar, barcha simptomatik va umumiy quvvatlantiruvchi konservativ davo hamda, yuqori texnologiyali tashxislash, shu bilan birga, uyqu arteriyalarida ochiq, yopiq va kombinirlangan gibrid jarrohlik amaliyoti uchun (yondosh kasalliklari mavjud bemorlarda)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Вне зависимости от стадии заболевания применяется все виды симптоматического и общего поддерживающего консервативного лечения, а также высокотехнологичная диагностика, включая открытые, закрытые и комбинированные гибридные операции на сонных артериях (у пациентов с сопутствующими заболеваниями)."
@@ -7958,7 +7958,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Острое отравление едкими веществами (кислотами — уксусной кислотой, соляной кислотой, серной кислотой и другими кислотами, щелочами, фенолами, окислителями, моющими средствами)."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Acute poisoning by corrosive substances (acids — acetic, hydrochloric, sulfuric and other acids, alkalis, phenols, oxidizing agents, detergents)."
+  * ^designation[=].value = "Acute poisoning by corrosive substances (acids - acetic, hydrochloric, sulfuric and other acids, alkalis, phenols, oxidizing agents, detergents)."
 * #1592 "Og‘ir metal tuzlaridan o‘tkir zaharlanish (qo‘rg‘oshin, simob, bariy va boshqa metallar)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Острое отравление солями тяжелых металлов (свинца, ртути, бария и других металлов)"
@@ -7983,7 +7983,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Острое отравление биологическими ядами (укусы ядовитых змей - гадюка, гадюка, змея, кобра; черная кобра)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Acute poisoning by biological toxins (venomous snake bites — viper, pit viper, saw-scaled viper, cobra; black widow spider)"
+  * ^designation[=].value = "Acute poisoning by biological toxins (venomous snake bites - viper, pit viper, saw-scaled viper, cobra; black widow spider)"
 * #1597 "Biologik zaharlardan o‘tkir zaharlanish (chayon chaqishi, ari va asal ari chaqishi va boshqa hasharotlar)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Острое отравление биологическими ядами (укусы скорпионов, пчел и медоносных пчел, а также других насекомых)."
@@ -8053,7 +8053,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Ущемленные грыжи — паховые (косые, прямые), бедренно-пупочные и паховые грыжи; пупочные грыжи и грыжи передней брюшной стенки, послеоперационные грыжи передней брюшной стенки (вентральные)."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Strangulated hernias — inguinal (oblique, direct), femoral, umbilical and inguinal hernias; umbilical and anterior abdominal wall hernias, postoperative (ventral) hernias of the anterior abdominal wall."
+  * ^designation[=].value = "Strangulated hernias - inguinal (oblique, direct), femoral, umbilical and inguinal hernias; umbilical and anterior abdominal wall hernias, postoperative (ventral) hernias of the anterior abdominal wall."
 * #1611 "Qorin bo‘shlig‘i a’zolarining asoratlangan exinokokkozi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Осложненный эхинококкоз органов брюшной полости"
@@ -8698,7 +8698,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Органическая эректильная дисфункция (терапия третьей линии — при протезировании полового члена)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Organic erectile dysfunction (third-line therapy — penile prosthesis implantation)"
+  * ^designation[=].value = "Organic erectile dysfunction (third-line therapy - penile prosthesis implantation)"
 * #1740 "Kasallik asoratlarining qaytalanishida jarrohlik amaliyotini bajarish uchun"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Провести оперативное вмешательство в случае рецидива осложнений заболевания."
@@ -8923,12 +8923,12 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Коксартроз. Коксартроз III-IV степени, умеренная функциональная недостаточность сустава (контрактуры) — (с целью консервативного и оперативного лечения)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Coxarthrosis. Grade III–IV coxarthrosis, moderate functional joint insufficiency (contractures) — (for conservative and surgical treatment)"
+  * ^designation[=].value = "Coxarthrosis. Grade III–IV coxarthrosis, moderate functional joint insufficiency (contractures) - (for conservative and surgical treatment)"
 * #1785 "Koksartroz. IV darajali koksartrozlar, bo‘g‘imning og‘ir darajadagi funksional yetishmovchiligi (kontrakturalar, ankilozlar neartrozlar, son suyagi boshchasining yemirilishi) — (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Коксартроз. Коксартроз IV степени, тяжелая функциональная недостаточность сустава (контрактуры, анкилоз-нонартроз, эрозия головки бедренной кости) — (с целью оперативного лечения)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Coxarthrosis. Grade IV coxarthrosis, severe functional joint insufficiency (contractures, ankylosis, nearthrosis, erosion of the femoral head) — (for surgical treatment)"
+  * ^designation[=].value = "Coxarthrosis. Grade IV coxarthrosis, severe functional joint insufficiency (contractures, ankylosis, nearthrosis, erosion of the femoral head) - (for surgical treatment)"
 * #1786 "Koksartroz. Displastik koksartrozlar (konservativ va operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Коксартроз. Диспластический коксартроз (для консервативного и оперативного лечения)"
@@ -8938,52 +8938,52 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Коксартроз. Диспластический коксартроз (околоартроз, эрозия головки бедренной кости) – с целью оперативного лечения."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Coxarthrosis. Dysplastic coxarthrosis (nearthrosis, erosion of the femoral head) — for surgical treatment."
+  * ^designation[=].value = "Coxarthrosis. Dysplastic coxarthrosis (nearthrosis, erosion of the femoral head) - for surgical treatment."
 * #1788 "Koksartroz. Displastik koksartrozlar — konservativ va operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Коксартроз. Диспластический коксартроз — с целью консервативного и оперативного лечения."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Coxarthrosis. Dysplastic coxarthrosis — for conservative and surgical treatment."
+  * ^designation[=].value = "Coxarthrosis. Dysplastic coxarthrosis - for conservative and surgical treatment."
 * #1789 "Koksartroz. Displastik koksartrozlar (neartrozlar, son suyagi boshchasining yemirilishi) — operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Коксартроз. Диспластический коксартроз (неартроз, эрозия головки бедренной кости) - с целью оперативного лечения."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Coxarthrosis. Dysplastic coxarthrosis (nearthrosis, erosion of the femoral head) — for surgical treatment."
+  * ^designation[=].value = "Coxarthrosis. Dysplastic coxarthrosis (nearthrosis, erosion of the femoral head) - for surgical treatment."
 * #1790 "Koksartroz. IV darajali koksartrozlar, bo‘g‘imning og‘ir darajadagi funksional yetishmovchiligi (kontrakturalar, ankilozlar neartrozlar, son suyagi boshchasining yemirilishi) — operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Коксартроз. Коксартроз IV степени, тяжелая функциональная недостаточность сустава (контрактуры, анкилоз-нонартроз, эрозия головки бедренной кости) - с целью оперативного лечения."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Coxarthrosis. Grade IV coxarthrosis, severe functional joint insufficiency (contractures, ankylosis, nearthrosis, erosion of the femoral head) — for surgical treatment."
+  * ^designation[=].value = "Coxarthrosis. Grade IV coxarthrosis, severe functional joint insufficiency (contractures, ankylosis, nearthrosis, erosion of the femoral head) - for surgical treatment."
 * #1791 "Koksartroz. IV darajali koksartrozlar, bo‘g‘imning og‘ir darajadagi funksional yetishmovchiligi (kontrakturalar, ankilozlar neartrozlar, son suyagi boshchasining yemirilishi) — operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Коксартроз. Коксартроз IV степени, тяжелая функциональная недостаточность сустава (контрактуры, анкилозы, нонартрозы, эрозии головки бедренной кости) - с целью оперативного лечения)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Coxarthrosis. Grade IV coxarthrosis, severe functional joint insufficiency (contractures, ankylosis, nearthrosis, erosion of the femoral head) — for surgical treatment"
+  * ^designation[=].value = "Coxarthrosis. Grade IV coxarthrosis, severe functional joint insufficiency (contractures, ankylosis, nearthrosis, erosion of the femoral head) - for surgical treatment"
 * #1792 "Ichki ortopedik protez moslamalar, implantat va transplantatlar bilan bog‘liq asoratlar. Bo‘g‘imlar total endoprotezlash amaliyotidan so‘nggi endoprotez komponentlaridan birining nostabilligi (konservativ terapiya, operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Осложнения, связанные с внутренними ортопедическими протезами, имплантатами и трансплантатами. Нестабильность одного из компонентов эндопротеза после тотального эндопротезирования сустава — для консервативного и оперативного лечения"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Complications of internal orthopedic prosthetic devices, implants and grafts. Instability of one endoprosthesis component after total joint replacement — for conservative and surgical treatment"
+  * ^designation[=].value = "Complications of internal orthopedic prosthetic devices, implants and grafts. Instability of one endoprosthesis component after total joint replacement - for conservative and surgical treatment"
 * #1793 "Ichki ortopedik protez moslamalar, implantat va transplantatlar bilan bog‘liq asoratlar. Bo‘g‘imlar total endoprotezlash amaliyotidan so‘nggi endoprotez bir necha komponentlarining nostabilligi (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Осложнения, связанные с внутренними ортопедическими протезами, имплантатами и трансплантатами. Нестабильность нескольких компонентов эндопротеза после тотального эндопротезирования сустава — для оперативного лечения"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Complications of internal orthopedic prosthetic devices, implants and grafts. Instability of several endoprosthesis components after total joint replacement — for surgical treatment"
+  * ^designation[=].value = "Complications of internal orthopedic prosthetic devices, implants and grafts. Instability of several endoprosthesis components after total joint replacement - for surgical treatment"
 * #1794 "Gonartroz. III-IV darajali gonartrozlar, bo‘g‘imning o‘rta darajadagi funksional yetishmovchiligi va o‘rta darajadagi deformatsiyalar (varus, valgus) — (konservativ terapiya, operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гонартроз. Гонартроз III-IV степени, умеренная функциональная недостаточность сустава и умеренные деформации (варус, вальгус) — (консервативная терапия, с целью оперативного лечения)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Gonarthrosis. Grade III–IV gonarthrosis, moderate functional joint insufficiency and moderate deformities (varus, valgus) — (conservative therapy, for surgical treatment)"
+  * ^designation[=].value = "Gonarthrosis. Grade III–IV gonarthrosis, moderate functional joint insufficiency and moderate deformities (varus, valgus) - (conservative therapy, for surgical treatment)"
 * #1795 "Gonartroz. III-IV darajali gonartrozlar, bo‘g‘imning og‘ir darajadagi funksional yetishmovchiligi (yozuvchi va bukuvchi kontrakturalar) va yuqori darajadagi deformatsiyalar (varus, valgus va bo‘g‘im yuzalari nuqsoni), medial kompartment xondronekrozi — (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гонартроз. Гонартроз III-IV степени, тяжелая функциональная недостаточность сустава (сгибательные и сгибательные контрактуры) и деформации высокого уровня (варусная, вальгусная и дефекты суставной поверхности), хондронекроз медиального отдела - (с целью оперативного лечения)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Gonarthrosis. Grade III–IV gonarthrosis, severe functional joint insufficiency (extension and flexion contractures) and high-grade deformities (varus, valgus and articular surface defects), chondronecrosis of the medial compartment — (for surgical treatment)"
+  * ^designation[=].value = "Gonarthrosis. Grade III–IV gonarthrosis, severe functional joint insufficiency (extension and flexion contractures) and high-grade deformities (varus, valgus and articular surface defects), chondronecrosis of the medial compartment - (for surgical treatment)"
 * #1796 "Gonartroz. III-IV darajali gonartrozlar, bo‘g‘imning o‘rta darajadagi funksional yetishmovchiligi va o‘rta darajadagi deformatsiyalar (varus, valgus) — (konservativ terapiya; operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Гонартроз. Гонартроз III-IV степени, умеренная функциональная недостаточность сустава и умеренные деформации (варус, вальгус) — (консервативная терапия; с целью оперативного лечения)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Gonarthrosis. Grade III–IV gonarthrosis, moderate functional joint insufficiency and moderate deformities (varus, valgus) — (conservative therapy; for surgical treatment)"
+  * ^designation[=].value = "Gonarthrosis. Grade III–IV gonarthrosis, moderate functional joint insufficiency and moderate deformities (varus, valgus) - (conservative therapy; for surgical treatment)"
 * #1797 "Tizza bo‘g‘imi menisk jarohatlari. Tizza bo‘g‘imi ichi shikastlanishlarini tashxislash, konservativ va operativ davo. Reabilitatsiya"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Травмы мениска коленного сустава. Диагностика, консервативное и оперативное лечение внутренних повреждений коленного сустава. Реабилитация"
@@ -8998,7 +8998,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Осложнения, связанные с имплантатами коленных связок. Миграция имплантата – с целью физиотерапевтических процедур."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Complications related to knee ligament implants. Implant migration — for physiotherapy procedures."
+  * ^designation[=].value = "Complications related to knee ligament implants. Implant migration - for physiotherapy procedures."
 * #1800 "Tizza bo‘g‘imi boylamlari implantlari bilan bog‘liq asoratlar. Implantning ko‘chishi, organizmning implantga nisbatan reaktivligi natijasida tizza bo‘g‘imi nostabilligining retsidivi (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Осложнения, связанные с имплантатами коленных связок. Рецидив нестабильности коленного сустава в результате миграции имплантата, реактивности организма на имплантат (с целью оперативного лечения)"
@@ -9008,22 +9008,22 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Рецидивирующий синовит крупных суставов. При осложнении конкретных заболеваний или травм коленных и других суставов, воспалений суставной сумки, вызывающих ограничение суставной активности, - с целью консервативной терапии, оперативного лечения."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Recurrent synovitis of large joints. As a complication of specific diseases or injuries of the knee and other joints, inflammation of the joint capsule causing limited joint function — for conservative therapy, surgical treatment."
+  * ^designation[=].value = "Recurrent synovitis of large joints. As a complication of specific diseases or injuries of the knee and other joints, inflammation of the joint capsule causing limited joint function - for conservative therapy, surgical treatment."
 * #1802 "Yirik bo‘g‘imlarning qaytalanuvchi sinovitlari. Tizza va boshqa bo‘g‘imlardagi spetsifik kasalliklar yoki jarohatlar asorati sifatida bo‘g‘im faoliyatining cheklanishiga sabab bo‘luvchi, tez-tez qaytalanuvchi, konservativ davo samarasiz bo‘lgan bo‘g‘im xaltasining yallig‘lanishlari — operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Рецидивирующий синовит крупных суставов. Как осложнение конкретных заболеваний или травм коленных и других суставов, воспаление суставной сумки, вызывающее ограничение суставной активности, часто рецидивирует, консервативное лечение малоэффективно - с целью оперативного лечения."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Recurrent synovitis of large joints. As a complication of specific diseases or injuries of the knee and other joints, inflammation of the joint capsule causing limited joint function, frequently recurring, poorly responsive to conservative treatment — for surgical treatment."
+  * ^designation[=].value = "Recurrent synovitis of large joints. As a complication of specific diseases or injuries of the knee and other joints, inflammation of the joint capsule causing limited joint function, frequently recurring, poorly responsive to conservative treatment - for surgical treatment."
 * #1803 "Bo‘g‘imning chiqishi va chala chiqishi. Yelka suyagi boshchasining odatiy chiqishi (aylantiruvchi manjetaning jarohati bilan) — operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пролапс суставов и преждевременный пролапс. Нормальный вывих головки плечевой кости (при повреждении вращательной манжеты плеча) — для оперативного лечения."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Recurrent dislocation and subluxation of joint. Habitual dislocation of the humeral head (with rotator cuff injury) — for surgical treatment."
+  * ^designation[=].value = "Recurrent dislocation and subluxation of joint. Habitual dislocation of the humeral head (with rotator cuff injury) - for surgical treatment."
 * #1804 "Bo‘g‘imning chiqishi va chala chiqishi. Yelka suyagi boshchasining odatiy chiqishi (glenoid nuqsoni bilan; Bankart jarohati; aylantiruvchi manjetaning massiv jarohati bilan) — operativ davo maqsadida"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Пролапс суставов и преждевременный пролапс. Нормальное смещение головки плечевой кости (при дефекте гленоида; травме Банкарта; при массивном повреждении вращательной манжеты плечевой кости) — с целью оперативного лечения."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Recurrent dislocation and subluxation of joint. Habitual dislocation of the humeral head (with glenoid defect; Bankart lesion; massive rotator cuff injury) — for surgical treatment."
+  * ^designation[=].value = "Recurrent dislocation and subluxation of joint. Habitual dislocation of the humeral head (with glenoid defect; Bankart lesion; massive rotator cuff injury) - for surgical treatment."
 * #1805 "Suyaklar sinishlarining asoratli kechishi. Suyaklar siniqlarining noto‘g‘ri bitishi (operativ davo maqsadida)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Осложненное течение переломов костей. Неправильное сращение переломов костей (с целью оперативного лечения)"
@@ -9098,7 +9098,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Остеохондроз позвоночника (грыжи дисков). Одиночная грыжа или грыжи 2 дисков — для оперативного лечения"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Spinal osteochondrosis (disc herniations). Single herniation or herniations of 2 discs — for surgical treatment"
+  * ^designation[=].value = "Spinal osteochondrosis (disc herniations). Single herniation or herniations of 2 discs - for surgical treatment"
 * #1820 "Umurtqa pog‘onasi osteoxondrozi (disk churralari). Asoratlangan disk churralari, umurtqa kanali stenozi, operatsiyadan so‘nggi retsidivlar"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Остеохондроз позвоночника (грыжи дисков). Осложнённые грыжи дисков, стеноз позвоночного канала, послеоперационные рецидивы"
@@ -9163,7 +9163,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Врожденные деформации грудной клетки. Деформации средней и тяжёлой степени, нарушение дыхательной функции. Сложные глубокие деформации грудной клетки и рецидивы деформаций — для оперативного лечения"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Congenital chest wall deformities. Moderate and severe deformities, respiratory impairment. Complex deep chest deformities and recurrent deformities — for surgical treatment"
+  * ^designation[=].value = "Congenital chest wall deformities. Moderate and severe deformities, respiratory impairment. Complex deep chest deformities and recurrent deformities - for surgical treatment"
 * #1833 "Mineral almashinuvi buzilishlari. Tashxislash, konservativ va operativ davo"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Нарушения минерального обмена. Диагностика, консервативное и оперативное лечение"
@@ -10648,7 +10648,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "В фазе I. Орхофуникукулэктомия, химиолучевая терапия на основании гистологического заключения. На основании гистологического заключения. Операция Шевассю. На II и III стадии. Орхофуникукулэктомия, химиолучевая терапия на основании гистологического заключения. Создание эндоскопических искусственных мочевых путей (чрескожная нефростомия, стентирование мочеточника). В резектабельных случаях метастатического поражения лимфатических узлов за брюшиной проводят радикальную операцию (комбинированную, одномоментную операцию по инструкции), химиолучевую, химиотерапию, таргетную терапию и трансплантацию костного мозга по стандартному и клиническому протоколу у детей до 18 лет на всех стадиях заболевания."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stage I: orchifuniculectomy, chemoradiotherapy based on histology. Chevassu operation based on histology. Stages II and III: orchifuniculectomy, chemoradiotherapy based on histology. Endoscopic urinary diversion (percutaneous nephrostomy, ureteral stenting). In resectable metastatic retroperitoneal lymph node involvement — radical surgery (combined, simultaneous surgery as indicated), chemoradiotherapy, chemotherapy, targeted therapy and bone marrow transplantation according to standard and clinical protocols in children under 18 at all stages of the disease."
+  * ^designation[=].value = "Stage I: orchifuniculectomy, chemoradiotherapy based on histology. Chevassu operation based on histology. Stages II and III: orchifuniculectomy, chemoradiotherapy based on histology. Endoscopic urinary diversion (percutaneous nephrostomy, ureteral stenting). In resectable metastatic retroperitoneal lymph node involvement - radical surgery (combined, simultaneous surgery as indicated), chemoradiotherapy, chemotherapy, targeted therapy and bone marrow transplantation according to standard and clinical protocols in children under 18 at all stages of the disease."
 * #2130 "I bosqichda. Orxofunikulektomiya, gistologik xulosasi asosida kimyo-nur terapiya. Gistologik xulosasi asosida. Shevassyu operatsiyasi. II va III bosqichida. Orxofunikulektomiya, gistologik xulosasi asosida kimyo-nur terapiya. Endoskopik sun’iy peshob yo‘lini hosil qilish (perkutan nefrostomiya, siydik nayini stentlash). Qorin parda orti metastatik limfa tugunlarning rezektabl holatlarida radikal jarrohlik amaliyoti (ko‘rsatma asosida kombinirlangan, simultant operatsiya) kimyo-nur terapiya"
   * ^designation[0].language = #ru
   * ^designation[=].value = "В фазе I. Орхофуникукулэктомия, химиолучевая терапия на основании гистологического заключения. На основании гистологического заключения. Операция Шевассю. На II и III стадии. Орхофуникукулэктомия, химиолучевая терапия на основании гистологического заключения. Создание эндоскопических искусственных мочевых путей (чрескожная нефростомия, стентирование мочеточника). Радикальная операция при резектабельных метастатических лимфатических узлах за брюшиной (комбинированная, одномоментная операция по инструкции) химиолучевая терапия"
@@ -10668,7 +10668,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "При стадиях IVb и IVc — паллиативная химиолучевая (таргетная) терапия или паллиативное хирургическое лечение"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stages IVb and IVc — palliative chemoradiotherapy (targeted) or palliative surgical treatment"
+  * ^designation[=].value = "Stages IVb and IVc - palliative chemoradiotherapy (targeted) or palliative surgical treatment"
 * #2134 "I, II bosqichda kimyo-nur terapiya (target)va radikal jarrohlik davo, III bosqichda radikal-rekonstruktiv jarrohlik davo, ad’yuvant kombinirlangan davo"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Химиолучевая терапия (таргетная) и радикальное хирургическое лечение в I, II стадии, радикально-реконструктивное хирургическое лечение в III стадии, адъювантное комбинированное лечение"
@@ -10678,7 +10678,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "При стадиях IVb и IVc — паллиативная химиолучевая терапия или паллиативное хирургическое лечение"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stages IVb and IVc — palliative chemoradiotherapy or palliative surgical treatment"
+  * ^designation[=].value = "Stages IVb and IVc - palliative chemoradiotherapy or palliative surgical treatment"
 * #2136 "I, II, III va IVa bosqichda kimyo-nur (target) terapiya, radikal va palliativ jarrohlik davo va noad’yuvant va ad’yuvant kimyo va nur davo"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Химио-световая (таргетная) терапия, радикальное и паллиативное хирургическое лечение и неоадъювантная и адъювантная химио- и световая терапия на стадиях I, II, III и IVa."
@@ -10703,7 +10703,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "При стадиях IVb и IVc — паллиативная химиолучевая (таргетная) терапия или паллиативное хирургическое лечение"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stages IVb and IVc — palliative chemoradiotherapy (targeted) or palliative surgical treatment"
+  * ^designation[=].value = "Stages IVb and IVc - palliative chemoradiotherapy (targeted) or palliative surgical treatment"
 * #2141 "I, II, III va IVa bosqichda kimyo-nur (target) terapiya, radikal va palliativ jarrohlik davo, noad’yuvant va ad’yuvant kimyo-nur, davo"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Химиолучевая (таргетная) терапия, радикальное и паллиативное хирургическое лечение, неоадъювантная и адъювантная химиолучевая терапия, лечение в стадии I, II, III и IVa."
@@ -10738,12 +10738,12 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неадъювантная химиотерапия на стадиях II, III. I, II и III этапы – радикальное хирургическое лечение, иммуно- и таргетная комбинированная адъювантная терапия."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Neoadjuvant chemotherapy for stages II, III. Stages I, II and III — radical surgical treatment, combined adjuvant immunotherapy and targeted therapy."
+  * ^designation[=].value = "Neoadjuvant chemotherapy for stages II, III. Stages I, II and III - radical surgical treatment, combined adjuvant immunotherapy and targeted therapy."
 * #2148 "II, III bosqichlarda noad’yuvant kimyoterapiya. I, II va III bosqichlar radikal jarrohlik davosi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неадъювантная химиотерапия на стадиях II, III. I, II и III стадии – радикальное хирургическое лечение."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Neoadjuvant chemotherapy for stages II, III. Stages I, II and III — radical surgical treatment."
+  * ^designation[=].value = "Neoadjuvant chemotherapy for stages II, III. Stages I, II and III - radical surgical treatment."
 * #2149 "I bosqichda xirurgik davo"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Хирургическое лечение при стадии I"
@@ -10773,12 +10773,12 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "I, II и III этапы радикальное и реконструктивное хирургическое лечение, IV этапы комбинированные, реконструктивные операции (первично-множественные опухоли, при распространении опухоли на соседние органы, синхронная и метахронная резекция метастазов), таргетная+химиотерапия и иммунотерапия."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stages I, II and III — radical and reconstructive surgical treatment; stage IV — combined, reconstructive operations (multiple primary tumors, tumor spread to adjacent organs, synchronous and metachronous resection of metastases), targeted therapy + chemotherapy and immunotherapy."
+  * ^designation[=].value = "Stages I, II and III - radical and reconstructive surgical treatment; stage IV - combined, reconstructive operations (multiple primary tumors, tumor spread to adjacent organs, synchronous and metachronous resection of metastases), targeted therapy + chemotherapy and immunotherapy."
 * #2155 "III bosqichlarda noad’yuvant kimyoterapiya. I, II va III bosqichlar radikal va kombinirlashgan, rekonstruktiv tiklash jarrohlik davosi, IV bosqichlarda kombinirlangan va rekonstruktiv tiklash operatsiya (birlamchi ko‘p o‘smalar, o‘smani qo‘shni a’zolarga o‘sib o‘tganda, sinxron va metaxron metastaz ektomiya), target+kimyoterapiya va immunoterapiyasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неадъювантная химиотерапия на стадии III. I, II и III стадии - радикальное и комбинированное, реконструктивно-хирургическое лечение, IV стадии - комбинированно-реконструктивное хирургическое лечение (первично-множественные опухоли, при распространении опухоли на соседние органы, синхронные и метахронные метастазы, эктомия), таргетная + химиотерапия и иммунотерапия."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Neoadjuvant chemotherapy for stage III. Stages I, II and III — radical and combined reconstructive surgical treatment; stage IV — combined reconstructive surgical treatment (multiple primary tumors, tumor spread to adjacent organs, synchronous and metachronous metastasectomy), targeted therapy + chemotherapy and immunotherapy."
+  * ^designation[=].value = "Neoadjuvant chemotherapy for stage III. Stages I, II and III - radical and combined reconstructive surgical treatment; stage IV - combined reconstructive surgical treatment (multiple primary tumors, tumor spread to adjacent organs, synchronous and metachronous metastasectomy), targeted therapy + chemotherapy and immunotherapy."
 * #2156 "III bosqichda noad’yuvant kimyo va nur terapiyasi, I, II va III bosqichlar radikal va kombinirlashgan, rekonstruktiv tiklash jarrohlik davosi, IV bosqichlarda kombinirlangan va rekonstruktiv tiklash operatsiya (birlamchi ko‘p o‘smalar, o‘smani qo‘shni a’zolarga o‘sib o‘tganda, sinxron va metaxron metastaz ektomiya), target+kimyoterapiya va immunoterapiyasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неадъювантная химио- и лучевая терапия в III стадии, радикальное и комбинированное, реконструктивно-реконструктивное хирургическое лечение в I, II и III стадиях, комбинированное и реконструктивное хирургическое лечение в IV стадии (множественные первичные опухоли, при распространении опухоли на соседние органы, синхронная и метахронная метастазэктомия), таргетная + химиотерапия и иммунотерапия."
@@ -10938,7 +10938,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "При стадиях IVb и IVc — паллиативная химиолучевая (таргетная) терапия или паллиативное хирургическое лечение"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stages IVb and IVc — palliative chemoradiotherapy (targeted) or palliative surgical treatment"
+  * ^designation[=].value = "Stages IVb and IVc - palliative chemoradiotherapy (targeted) or palliative surgical treatment"
 * #2188 "I, II, III va IVa bosqichda kimyo-nur (target) terapiya, radikal va palliativ jarrohlik davo va noad’yuvant va ad’yuvant kimyo-nur davo"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Химио-лучевая (таргетная) терапия, радикальное и паллиативное хирургическое лечение и неоадъювантная и адъювантная химиолучевая терапия на стадиях I, II, III и IVa."
@@ -10953,7 +10953,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "При стадиях IVb и IVc — паллиативная (таргетная) химиолучевая терапия или паллиативное хирургическое лечение"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Stages IVb and IVc — palliative (targeted) chemoradiotherapy or palliative surgical treatment"
+  * ^designation[=].value = "Stages IVb and IVc - palliative (targeted) chemoradiotherapy or palliative surgical treatment"
 * #2191 "I, II, III va IVa bosqichda kimyo-nur (target) terapiya, radikal va palliativ jarrohlik davo va noad’yuvant va ad’yuvant kimyo-nur davo. Suyak ko‘migi transplantatsiyasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Химио-лучевая (таргетная) терапия, радикальное и паллиативное хирургическое лечение и неоадъювантная и адъювантная химиолучевая терапия на стадиях I, II, III и IVa. Трансплантация костного мозга"
@@ -11938,7 +11938,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Оперативное вмешательство с помощью аппарата искусственного кровообращения или на работающем сердце, при наличии сопутствующих заболеваний (транскатетерная имплантация аортального клапана — TAVI)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Surgery with cardiopulmonary bypass or on the beating heart in patients with comorbidities (transcatheter aortic valve implantation — TAVI)"
+  * ^designation[=].value = "Surgery with cardiopulmonary bypass or on the beating heart in patients with comorbidities (transcatheter aortic valve implantation - TAVI)"
 * #2388 "Sun’iy qon aylantirish uskunasi yordamida yoki ishlab turgan yurakda jarrohlik amaliyotini o‘tkazish, kasalliklar komorbid holati mavjud bo‘lganda"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Проведение хирургического вмешательства с использованием аппарата искусственного кровообращения или на работающем сердце при наличии коморбидных заболеваний"
@@ -11958,7 +11958,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Хирургическая операция с использованием аппаратуры искусственного кровообращения при наличии коморбидных состояний (транскатетерная имплантация аортального клапана — ТАВИ)"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Surgery with cardiopulmonary bypass in the presence of comorbid conditions (transcatheter aortic valve implantation — TAVI)"
+  * ^designation[=].value = "Surgery with cardiopulmonary bypass in the presence of comorbid conditions (transcatheter aortic valve implantation - TAVI)"
 * #2392 "Konservativ va jarrohlik amaliyotini o‘tkazish"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Проведение консервативных и хирургических процедур"
@@ -12413,7 +12413,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Лечение на конечной стадии спленэктомии, курсы лечения основного заболевания (хелатор) при подозрении на первичное заболевание"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Definitive treatment — splenectomy; courses of treatment for the underlying disease (chelator) when the primary disease is suspected"
+  * ^designation[=].value = "Definitive treatment - splenectomy; courses of treatment for the underlying disease (chelator) when the primary disease is suspected"
 * #2483 "Birlamchi gemolitik kamqonligi, asosiy kasalligi va gemolitik kriz bo‘yicha davo kurslarini o‘tkazish. Cplenektomiya uchun"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Проведение курсов лечения первичной гемолитической анемии, основного заболевания и гемолитического криза. Для спленэктомии"
@@ -14623,7 +14623,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Другие приобретенные деформации опорно-двигательного аппарата и соединительной ткани. Приобретенная деформация носа – высокотехнологичная реконструктивная хирургическая процедура."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Other acquired deformities of the musculoskeletal system and connective tissue. Acquired nasal deformity — high-tech reconstructive surgical procedure."
+  * ^designation[=].value = "Other acquired deformities of the musculoskeletal system and connective tissue. Acquired nasal deformity - high-tech reconstructive surgical procedure."
 * #2925 "Travma va uning so‘ngidagi perixondrit yuzaga keltirgan quloq chanog‘i deformatsiyasi. Tashxislash va operativ davo"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Деформация ушной раковины, вызванная травмой и последующим перихондритом. Диагностика и оперативное лечение"
@@ -16478,7 +16478,7 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Другие (предполагаемые) аномалии и травмы плода, требующие медицинской помощи матери. Асцит плода (асцит, гидроторакс, хилоторакс), требующий малоинвазивных внутриутробных хирургических вмешательств у плода, врожденные пороки развития плода, требующие усиковой пункции и дренирующих методов (гидронефроз почки, гидроцефалия, клапан задней уретры) — амниоцентез, лапароцентез, торакоцентез, торакоамниальное, нефроамниальное, пузырно-амниальное шунтирование."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Maternal care for other (suspected) fetal abnormality and damage. Fetal hydrops (ascites, hydrothorax, chylothorax) requiring minimally invasive intrauterine fetal surgery; congenital fetal malformations requiring ultrasound-guided puncture and drainage (hydronephrosis, hydrocephalus, posterior urethral valves) — amniocentesis, laparocentesis, thoracocentesis, thoraco-amniotic, nephro-amniotic, vesico-amniotic shunting."
+  * ^designation[=].value = "Maternal care for other (suspected) fetal abnormality and damage. Fetal hydrops (ascites, hydrothorax, chylothorax) requiring minimally invasive intrauterine fetal surgery; congenital fetal malformations requiring ultrasound-guided puncture and drainage (hydronephrosis, hydrocephalus, posterior urethral valves) - amniocentesis, laparocentesis, thoracocentesis, thoraco-amniotic, nephro-amniotic, vesico-amniotic shunting."
 * #3296 "Onaga tibbiy yordam ko‘rsatishni talab qiluvchi, homilaning aniqlanmagan anomaliyasi va shikastlanishi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неуточненные аномалии и травмы плода, требующие медицинской помощи матери."
@@ -16833,22 +16833,22 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[0].language = #ru
   * ^designation[=].value = "Семейный прогрессирующий внутрипеченочный холестаз — тяжелый статус"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Progressive familial intrahepatic cholestasis — severe condition"
+  * ^designation[=].value = "Progressive familial intrahepatic cholestasis - severe condition"
 * #3367 "Oilaviy progressiv jigar ichi xolestazi — umumiy ahvoli yengil va o‘rtacha og‘irlikda"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Семейный прогрессирующий внутрипеченочный холестаз – в целом от легкой до умеренной степени тяжести."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Progressive familial intrahepatic cholestasis — mild to moderate overall condition."
+  * ^designation[=].value = "Progressive familial intrahepatic cholestasis - mild to moderate overall condition."
 * #3368 "Aladjill sindrom — umumiy ahvoli og‘ir darajasi"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Синдром Аладжила — общее состояние тяжелое."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Alagille syndrome — severe overall condition."
+  * ^designation[=].value = "Alagille syndrome - severe overall condition."
 * #3369 "Aladjill sindrom — umumiy ahvoli yengil va o‘rtacha og‘irlikda"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Синдром Аладжиля — общее состояние легкой и средней степени тяжести."
   * ^designation[+].language = #en
-  * ^designation[=].value = "Alagille syndrome — mild to moderate overall condition."
+  * ^designation[=].value = "Alagille syndrome - mild to moderate overall condition."
 * #3370 "Kasallikni og‘ir darajasi (simptomatik davo)"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Тяжёлая степень заболевания (симптоматическое лечение)"
