@@ -16590,11 +16590,11 @@
       "designation": [
         {
           "language": "ru",
-          "value": "Внутричерепное осложнение при осложнениях основания черепа"
+          "value": "Внутричерепные осложнения, осложнения основания черепа"
         },
         {
           "language": "en",
-          "value": "Intracranial complication with skull base involvement"
+          "value": "Intracranial complications, skull base complications"
         }
       ]
     },
@@ -19320,11 +19320,11 @@
       "designation": [
         {
           "language": "ru",
-          "value": "Крупный для своего гестационного возраста плод"
+          "value": "Новорождённый, крупный для гестационного возраста"
         },
         {
           "language": "en",
-          "value": "Large for gestational age"
+          "value": "Large for gestational age newborn"
         }
       ]
     },
@@ -19348,11 +19348,11 @@
       "designation": [
         {
           "language": "ru",
-          "value": "Детский диабет"
+          "value": "Неонатальный сахарный диабет"
         },
         {
           "language": "en",
-          "value": "Neonatal diabetes"
+          "value": "Neonatal diabetes mellitus"
         }
       ]
     },

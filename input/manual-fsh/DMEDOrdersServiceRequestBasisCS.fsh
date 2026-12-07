@@ -5926,9 +5926,9 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[=].value = "Chronic process with cholesteatoma requiring surgical treatment."
 * #1185 "Kalla ichi asorati, kalla asosi asoratlarida"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Внутричерепное осложнение при осложнениях основания черепа"
+  * ^designation[=].value = "Внутричерепные осложнения, осложнения основания черепа"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Intracranial complication with skull base involvement"
+  * ^designation[=].value = "Intracranial complications, skull base complications"
 * #1186 "Asoratlanmagan, faqat konservativ davo talab qiladigan holatlar"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неосложненные случаи, требующие только консервативного лечения."
@@ -6901,9 +6901,9 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[=].value = "Congenital anemia"
 * #1380 "Gestatsion yoshiga nisbatan katta chaqaloq"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Крупный для своего гестационного возраста плод"
+  * ^designation[=].value = "Новорождённый, крупный для гестационного возраста"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Large for gestational age"
+  * ^designation[=].value = "Large for gestational age newborn"
 * #1381 "Qandli diabet kasaligi aziyat chekuvchi onalardan tug'ilgan chaqaloqlar. Chaqaloqlar qandli diabeti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Дети, рожденные от матерей с диабетом. Дети с диабетом."
@@ -6911,9 +6911,9 @@ Description: "DMED source codes for ServiceRequest treatment bases."
   * ^designation[=].value = "Infants of diabetic mothers. Infants with diabetes."
 * #1382 "Chaqaloqlar qandli diabeti"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Детский диабет"
+  * ^designation[=].value = "Неонатальный сахарный диабет"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Neonatal diabetes"
+  * ^designation[=].value = "Neonatal diabetes mellitus"
 * #1383 "Infektsiya okibatida kelib chikan neonatal sariqlik"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Желтуха новорожденных, вызванная инфекцией"

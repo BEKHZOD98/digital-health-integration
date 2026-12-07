@@ -5926,9 +5926,9 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Chronic process with cholesteatoma requiring surgical treatment."
 * #basis-0001-01185 "Kalla ichi asorati, kalla asosi asoratlarida"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Внутричерепное осложнение при осложнениях основания черепа"
+  * ^designation[=].value = "Внутричерепные осложнения, осложнения основания черепа"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Intracranial complication with skull base involvement"
+  * ^designation[=].value = "Intracranial complications, skull base complications"
 * #basis-0001-01186 "Asoratlanmagan, faqat konservativ davo talab qiladigan holatlar"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Неосложненные случаи, требующие только консервативного лечения."
@@ -6901,9 +6901,9 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Congenital anemia"
 * #basis-0001-01380 "Gestatsion yoshiga nisbatan katta chaqaloq"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Крупный для своего гестационного возраста плод"
+  * ^designation[=].value = "Новорождённый, крупный для гестационного возраста"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Large for gestational age"
+  * ^designation[=].value = "Large for gestational age newborn"
 * #basis-0001-01381 "Qandli diabet kasaligi aziyat chekuvchi onalardan tug'ilgan chaqaloqlar. Chaqaloqlar qandli diabeti"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Дети, рожденные от матерей с диабетом. Дети с диабетом."
@@ -6911,9 +6911,9 @@ Description: "ServiceRequest basis codes in Uzbekistan"
   * ^designation[=].value = "Infants of diabetic mothers. Infants with diabetes."
 * #basis-0001-01382 "Chaqaloqlar qandli diabeti"
   * ^designation[0].language = #ru
-  * ^designation[=].value = "Детский диабет"
+  * ^designation[=].value = "Неонатальный сахарный диабет"
   * ^designation[+].language = #en
-  * ^designation[=].value = "Neonatal diabetes"
+  * ^designation[=].value = "Neonatal diabetes mellitus"
 * #basis-0001-01383 "Infektsiya okibatida kelib chikan neonatal sariqlik"
   * ^designation[0].language = #ru
   * ^designation[=].value = "Желтуха новорожденных, вызванная инфекцией"
