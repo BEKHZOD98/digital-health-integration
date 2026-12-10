@@ -6,6 +6,8 @@
 
 [Blood ServiceRequest](StructureDefinition-blood-servicerequest.html) adds a [plasma fractionation example](ServiceRequest-example-blood-plasma-fractionation-order.html) with a fresh frozen plasma unit and the fractionation plant as performer.
 
+[Donor deferral reasons](CodeSystem-donor-deferral-reason-cs.html) include code `donrsn-0001-00042` for a sample tube rejected at reception.
+
 [ServiceRequest treatment bases](CodeSystem-orders-service-request-basis-cs.html) are updated from the supplied DHP list, and the 48 codes absent from it are retired, so new data can no longer use them. The new [DMED source codes](CodeSystem-dmed-orders-service-request-basis-cs.html), their [value set](ValueSet-dmed-orders-service-request-basis-vs.html) and [ConceptMap](ConceptMap-dmed-orders-service-request-basis-to-dhp.html) map DMED treatment bases to DHP codes.
 
 #### Documentation
