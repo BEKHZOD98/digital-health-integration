@@ -1,3 +1,9 @@
+### In development
+
+#### Added
+
+[Eligibility Part Revision](StructureDefinition-eligibility-part-revision.html) is a new internal extension that the DHP preferential hospitalization service writes on the resources it builds, one mark per source data part, so that the Form 066 document is built only from up-to-date resources. Other systems should not set it and can ignore it.
+
 ### Version 0.15.0
 
 #### Added
