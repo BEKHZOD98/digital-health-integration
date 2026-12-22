@@ -417,6 +417,98 @@ Usage: #definition
 * uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/ambulance-call-card"
 * uniqueId[=].preferred = true
 
+Instance: sanitary-sampling-act-number-system
+InstanceOf: NamingSystem
+Description: "Identifier system for public health laboratory sampling act numbers in Uzbekistan"
+Usage: #definition
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/sanitary-sampling-act-number-system"
+* name = "UzbekistanSanitarySamplingActNumber"
+* status = #active
+* kind = #identifier
+* publisher = "Uzinfocom"
+* responsible = "Ministry of Health of the Republic of Uzbekistan"
+* date = "2026-12-03"
+* description = "Naming system for the IDs that the laboratory information system (LIS) of the sanitary-epidemiological service gives to sampling acts, such as 247. The value is the act ID as the LIS shows it, with no prefix. All SES laboratories in the country work in one LIS, which numbers sampling acts in a single sequence, so an act ID is unique nationwide. It is not the sequence number (Dalolatnoma tartib raqami) that a laboratory gives the act when it receives it."
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* usage = "Used in ServiceRequest.identifier of the Public Health Laboratory ServiceRequest. When the SES sends the same act to another laboratory (Boshqa laboratoriyaga qo'shish), the LIS keeps the act ID, so each laboratory's ServiceRequest carries the same value and they differ in performerType: a conditional create searches by identifier and performer-type."
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sampling-act"
+* uniqueId[=].preferred = true
+
+// CORE-RELEASE #227: remove once UZ Core releases uzb-sanitary-sample-number
+Instance: sanitary-sample-number-system
+InstanceOf: NamingSystem
+Description: "Identifier system for public health laboratory sample numbers in Uzbekistan"
+Usage: #definition
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/sanitary-sample-number-system"
+* name = "UzbekistanSanitarySampleNumber"
+* status = #active
+* kind = #identifier
+* publisher = "Uzinfocom"
+* responsible = "Ministry of Health of the Republic of Uzbekistan"
+* date = "2026-12-03"
+* description = "Naming system for the sample numbers that the LIS SES gives to the samples listed in a sampling act. The number is the value of the sample's QR code: the act ID, a hyphen and the sample's sequence number within the act, so 247-1 is the first sample of act 247. Because act IDs are unique nationwide, so are sample numbers. UZ Core defines the same system as uzb-sanitary-sample-number for Substance.identifier; this NamingSystem is removed once this guide depends on a UZ Core release that has it."
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* usage = "Used in Specimen.identifier of the Public Health Laboratory Specimen"
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-sample"
+* uniqueId[=].preferred = true
+
+Instance: sanitary-lab-accession-number-system
+InstanceOf: NamingSystem
+Description: "Identifier system for public health laboratory accession numbers in Uzbekistan"
+Usage: #definition
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/sanitary-lab-accession-number-system"
+* name = "UzbekistanSanitaryLabAccessionNumber"
+* status = #active
+* kind = #identifier
+* publisher = "Uzinfocom"
+* responsible = "Ministry of Health of the Republic of Uzbekistan"
+* date = "2026-12-03"
+* description = "Naming system for the registration numbers (Dalolatnoma tartib raqami) that a laboratory of an SES gives to a sampling act when its registrar receives it, such as 26. Each laboratory numbers the acts in its own registration journal (Ro'yxatga olish jurnali), so a number is unique only within that laboratory. The system is therefore scoped by the laboratory: the base URI, the tax ID (soliq) of the SES and the laboratory department code from the Public health laboratory departments value set, as https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/200935935/sanlab-0001-00001."
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* usage = "Used in Specimen.accessionIdentifier of the Public Health Laboratory Specimen, with the SES in accessionIdentifier.assigner."
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession"
+* uniqueId[=].preferred = true
+* uniqueId[=].comment = "This is the base URI. In practice, append the tax ID of the SES and the laboratory department code: https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-accession/{soliq-id}/{department-code}"
+
+Instance: sanitary-lab-result-number-system
+InstanceOf: NamingSystem
+Description: "Identifier system for public health laboratory result numbers in Uzbekistan"
+Usage: #definition
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/sanitary-lab-result-number-system"
+* name = "UzbekistanSanitaryLabResultNumber"
+* status = #active
+* kind = #identifier
+* publisher = "Uzinfocom"
+* responsible = "Ministry of Health of the Republic of Uzbekistan"
+* date = "2026-12-03"
+* description = "Naming system for the result IDs that the LIS SES gives to the result of one sample, which covers all indicators measured in that sample. The value is the act ID, the laboratory registration number of the act and the sample's sequence number, joined by hyphens, so 247-26-01 is the result of the first sample of act 247 that the laboratory registered as 26. The act ID is unique nationwide."
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* usage = "Used in Observation.identifier of the Public Health Laboratory Result Observation: one Observation per sample, with each indicator as a component."
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-result"
+* uniqueId[=].preferred = true
+
+Instance: sanitary-lab-report-number-system
+InstanceOf: NamingSystem
+Description: "Identifier system for public health laboratory report numbers in Uzbekistan"
+Usage: #definition
+* url = "https://terminology.dhp.uz/fhir/integrations/NamingSystem/sanitary-lab-report-number-system"
+* name = "UzbekistanSanitaryLabReportNumber"
+* status = #active
+* kind = #identifier
+* publisher = "Uzinfocom"
+* responsible = "Ministry of Health of the Republic of Uzbekistan"
+* date = "2026-12-03"
+* description = "Naming system for the report (bayonnoma) numbers that the LIS SES gives when the public health doctor confirms the examination of a sampling act in one laboratory. The value is the act ID and the laboratory registration number of the act, joined by a hyphen, as 247-26. The act ID is unique nationwide."
+* jurisdiction = urn:iso:std:iso:3166#UZ "Uzbekistan"
+* usage = "Used in DiagnosticReport.identifier of the Public Health Laboratory DiagnosticReport: one report per sampling act and laboratory."
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://dhp.uz/fhir/core/sid/doc/uz/sanitary-lab-report"
+* uniqueId[=].preferred = true
+
 Instance: dmed-treatment-course-identifier-system
 InstanceOf: NamingSystem
 Usage: #definition
